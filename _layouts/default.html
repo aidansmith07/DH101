@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: "DH101 // CYBER_ARCHIVE" }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/cyberpunk.css' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- TOP HUD BAR -->
+  <header class="cyber-hud-bar">
+    <div class="hud-item">
+      <span class="hud-status-dot"></span>
+      <span style="color: var(--neon-cyan);">TERMINAL:</span>
+      <span style="color: var(--neon-green);">ACTIVE</span>
+      <span style="color: var(--text-muted); margin-left: 0.5rem;">// DH101.DENISON</span>
+    </div>
+    <nav>
+      <ul class="hud-nav">
+        <li><a href="{{ '/' | relative_url }}">◀ MAIN PORTAL</a></li>
+        <li><a href="{{ '/pages/about.html' | relative_url }}">ABOUT / QUALIFICATIONS</a></li>
+        <li><a href="{{ '/#makes' | relative_url }}">MAKES</a></li>
+        <li><a href="{{ '/#reflections' | relative_url }}">REFLECTIONS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN WRAPPER -->
+  <main class="cyber-container">
+    <div style="margin-bottom: 1.5rem;">
+      <a href="{{ '/' | relative_url }}" class="cyber-btn" style="font-size: 0.8rem; padding: 0.4rem 1rem;">
+        ◀ RETURN TO PORTAL
+      </a>
+    </div>
+
+    <!-- MARKDOWN CONTENT RENDERED WITH CYBERPUNK STYLING -->
+    <article class="markdown-body">
+      {{ content }}
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="cyber-footer">
+    <div class="footer-tags">
+      <span>// NETWORK: DENISON_DH</span>
+      <span>// STATUS: ARCHIVED</span>
+      <span>// PROTOCOL: SECURE_MD</span>
+    </div>
+    <p>© 2026 Aidan Smith // DH101 Spring 2026. Powered by Cyberpunk Design System.</p>
+  </footer>
+
+</body>
+</html>
+

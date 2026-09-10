@@ -1,0 +1,19 @@
+# ==============================================================================
+# DH101 // JEKYLL CONFIGURATION (GITHUB PAGES)
+# ==============================================================================
+title: "DH101 // CYBER_ARCHIVE"
+description: "Denison University DH 101 Spring 2026 - Critical Making, AI Reflection & Digital Culture"
+author: "Aidan Smith"
+
+# Permalinks and markdown settings
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Automatically apply the cyberpunk default layout to all markdown documents
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
