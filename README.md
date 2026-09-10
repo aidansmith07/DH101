@@ -87,3 +87,6 @@ A dedicated qualifications section has been configured in two locations:
 
 1. **Direct Browser View:** Double-click [`index.html`](./index.html) or open it with Live Server in VS Code.
 2. **GitHub Pages Deployment:** Once pushed to GitHub, enable GitHub Pages under *Settings > Pages* (deploy from `main` branch root). Jekyll will automatically build all markdown files using the Cyberpunk theme defined in `_layouts/default.html` and `assets/css/cyberpunk.css`.
+
+This is a test
+xcfl
