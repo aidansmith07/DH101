@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>404 // SIGNAL LOST // DH101</title>
+  <script>
+    // Old links to Markdown sources (e.g. /DH101/makes/week01.md) now live at the
+    // matching styled .html page. Send visitors there before anything renders.
+    (function () {
+      var path = window.location.pathname;
+      if (/\.md$/i.test(path)) {
+        window.location.replace(path.replace(/\.md$/i, '.html').toLowerCase() + window.location.hash);
+        return;
+      }
+      var saved = localStorage.getItem('cyber-theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <!-- Absolute paths: GitHub Pages serves this page at whatever URL was missing. -->
+  <link rel="stylesheet" href="/DH101/assets/css/cyberpunk.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main id="main-content" class="cyber-section" style="max-width: 720px; margin: 15vh auto; text-align: center; padding: 0 1.5rem;">
+    <h1 class="section-title" style="font-size: clamp(3rem, 12vw, 6rem); margin-bottom: 0.5rem;">404</h1>
+    <p style="font-family: 'Share Tech Mono', monospace; color: var(--neon-pink); letter-spacing: 0.1em;">SIGNAL LOST // FILE NOT FOUND</p>
+    <p>This page doesn&rsquo;t exist on the DH101 archive. It may have moved when the site switched to styled pages.</p>
+    <p style="margin-top: 2rem;">
+      <a href="/DH101/" class="cyber-btn">◀ Main Portal</a>
+      <a href="/DH101/#makes" class="cyber-btn cyber-btn-pink">Weekly Makes</a>
+    </p>
+  </main>
+</body>
+</html>
