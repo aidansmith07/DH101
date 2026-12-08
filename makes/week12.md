@@ -1,6 +1,5 @@
 # Week 12 – AI & Ecology
 
-## The Artifact
 ## Research Documentation
 For my sources I just did a simple google search and went from there. Through this I found the pieces listed below. What was hardest to find was the actual amount of materials and resources were used. Throughout my research I was constantly finding that these massive AI labs and companies don't really disclose the exact amount of resources they are using, making my search difficult. This is because as soon as people find out how much and how they are using the resources people will become very angry.
 
