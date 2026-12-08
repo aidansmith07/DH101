@@ -1,19 +1,11 @@
 # Week 3 – Selfie & Identity
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
-
 ### Picture #1: Brown Hair Baseline Selfie
 ![AI-generated realistic selfie portrait of a young man with dark brown wavy hair and brown eyes wearing a black crewneck shirt in front of a white door, created using OpenArt to explore algorithmic identity representation.](../assets/openart-thumbnail_23d38438_1789410486579.jpg "AI-generated selfie portrait with dark curly hair")
 
 ### Picture #2: Green Hair & Feature Modification
 ![Close-up AI-generated selfie portrait of a young man with dyed textured emerald-green hair, blue eyes, and a silver chain necklace looking directly into the camera against a neutral door background, created with OpenArt testing prompt modifications.](../assets/openart-thumbnail_9624c1bc_1789410831454.jpg "AI-generated selfie portrait with green hair")
-
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
 
 ## Reflection
 For this make I decided to put my facial features into a prompt and try and make it look as close as possible to my current look. DALLE (The tool I used via OpenArt) did a great job in capturing my features. For example they were easily able to capture the length of my hair almost exactly. I was shocked when I first saw this as I didn't really give it any measurement or anything for it to be able to tell the length. However this may not be as huge of a coincidence as one would think because I do have one of the most common hair types among young adults in the United States. On top of that it accurately made the texture of my hair. This was definitely a little concerning at first because in my prompts I never told the AI what kind of hair I possess. 

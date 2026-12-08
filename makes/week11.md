@@ -1,9 +1,6 @@
 # Week 11 – AI & Labor
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
-
 ## Research Notes
 For sources I primarily looked at basic information on Foxconn, looking at how they operate, what they do, and how they compare to other tech companies. Through this I was able to receive a lot of the basic information I needed to understand Foxconn as a whole. However, in order to gain information that was not listed in these reports I had to look deeper. I then proceeded to look into health reports of employees, along with their wage reports. This allowed for me to view the strain the work had on the employees daily lives.
 
