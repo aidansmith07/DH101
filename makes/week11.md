@@ -1,5 +1,16 @@
 # Week 11 – AI & Labor
 
+## The Artifact
+
+<div style="max-width: 640px;">
+<div style="position: relative; width: 100%; height: 0; padding-top: 129.4118%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform; border: 1px solid var(--border-cyan);">
+  <iframe title="Canva infographic for Week 11: Hidden Labor Within Supply Chain in Foxconn" loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" src="https://www.canva.com/design/DAHacwGOqEI/d-n60PIQyaI-KOokQN3W4Q/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+</div>
+
+<p><small><em><a href="https://www.canva.com/design/DAHacwGOqEI/d-n60PIQyaI-KOokQN3W4Q/watch?utm_content=DAHacwGOqEI&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener noreferrer">Hidden Labor Within Supply Chain in Foxconn</a> by Aidan Smith. Infographic made in Canva. If the frame does not load, open it with the link.</em></small></p>
+
 ## Research Notes
 For sources I primarily looked at basic information on Foxconn, looking at how they operate, what they do, and how they compare to other tech companies. Through this I was able to receive a lot of the basic information I needed to understand Foxconn as a whole. However, in order to gain information that was not listed in these reports I had to look deeper. I then proceeded to look into health reports of employees, along with their wage reports. This allowed for me to view the strain the work had on the employees daily lives.
 
@@ -23,7 +34,7 @@ The invisible work performed in the work of AI is everything that goes on behind
 The economic value made from this labor flows upward to a small concentration of corporations and investors in the Global North. The large tech companies as stated above are able to capture trillion-dollar valuations of their companies through presenting their AI tools as pure, autonomous software. By having such large salary margins these companies save large amounts of money through the use of labor laws outside of the United States.
 
 ## Attribution & AI Use
-- Tools used:
+- Tools used: Canva
 - AI prompts (summary):
 - What AI generated:
 - What you changed or decided:
