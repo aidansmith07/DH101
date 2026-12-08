@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DH101 // CYBERPUNK PORTAL</title>
+  <!-- Anti-flicker theme initialization -->
+  <script>
+    (function() {
+      var saved = localStorage.getItem('cyber-theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="assets/css/cyberpunk.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,36 +24,60 @@
 </head>
 <body>
 
+  <!-- KEYBOARD BYPASS SKIP LINK (WCAG 2.4.1) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- TOP HUD SYSTEM BAR -->
-  <header class="cyber-hud-bar">
-    <div class="hud-item">
-      <span class="hud-status-dot"></span>
-      <span style="color: var(--neon-cyan);">SYS_STATUS:</span>
-      <span style="color: var(--neon-green);">ONLINE</span>
-      <span style="color: var(--text-muted); margin-left: 0.5rem;">// NODE: DH101.DENISON</span>
+  <header class="cyber-hud-bar" role="banner">
+    <div class="hud-branding">
+      <a href="#hero" class="hud-brand-link" aria-label="DH101 Terminal Home">
+        <span class="hud-status-dot" aria-hidden="true"></span>
+        <span style="color: var(--neon-cyan);">SYS:</span>
+        <span style="color: var(--neon-green);">ONLINE</span>
+        <span class="hud-node" style="color: var(--text-muted); margin-left: 0.5rem;">// NODE: DH101</span>
+      </a>
     </div>
-    <div class="hud-item">
-      <span style="color: var(--neon-yellow);">TIME:</span>
-      <span id="cyber-clock" style="color: var(--text-main);">00:00:00 UTC</span>
+
+    <div class="hud-center" aria-label="System Clock">
+      <div class="hud-item">
+        <span style="color: var(--neon-yellow);">TIME:</span>
+        <span id="cyber-clock" style="color: var(--text-main);">00:00:00 EST</span>
+      </div>
     </div>
-    <nav>
+
+    <div class="hud-actions">
+      <!-- THEME TOGGLE BUTTON -->
+      <button type="button" class="cyber-theme-toggle" aria-label="Switch to Light Mode" title="Toggle Light / Dark Mode">
+        <span class="theme-toggle-icon" aria-hidden="true">☀️</span>
+        <span class="theme-toggle-text">DARK</span>
+      </button>
+
+      <!-- MOBILE HAMBURGER MENU BUTTON -->
+      <button type="button" class="hud-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span>MENU</span>
+      </button>
+    </div>
+
+    <!-- RESPONSIVE NAVIGATION DRAWER -->
+    <nav id="main-nav" class="hud-nav-container" aria-label="Main Navigation">
       <ul class="hud-nav">
-        <li><a href="#hero" class="active">HOME</a></li>
-        <li><a href="#qualifications" style="color: var(--neon-yellow); border-left-color: var(--neon-yellow);">QUALIFICATIONS</a></li>
-        <li><a href="#makes">MAKES</a></li>
-        <li><a href="#reflections">REFLECTIONS</a></li>
-        <li><a href="#dossier">DOCS</a></li>
+        <li><a href="#hero" class="active" aria-label="Navigate to Home section">HOME</a></li>
+        <li><a href="#qualifications" style="color: var(--neon-yellow); border-left-color: var(--neon-yellow);" aria-label="Navigate to Qualifications section">QUALIFICATIONS</a></li>
+        <li><a href="#makes" aria-label="Navigate to Weekly Makes section">MAKES</a></li>
+        <li><a href="#reflections" aria-label="Navigate to Weekly Reflections section">REFLECTIONS</a></li>
+        <li><a href="#dossier" aria-label="Navigate to Course Dossier and Policies section">DOCS</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- MAIN CONTAINER -->
-  <main class="cyber-container">
+  <main id="main-content" class="cyber-container" role="main">
 
     <!-- HERO SECTION -->
-    <section id="hero" class="cyber-hero">
+    <section id="hero" class="cyber-hero" aria-labelledby="hero-title">
       <span class="cyber-tag">SPRING 2026 // DIGITAL HUMANITIES 101</span>
-      <h1 class="glitch" data-text="DH101 : CYBER_ARCHIVE">DH101 : CYBER_ARCHIVE</h1>
+      <h1 id="hero-title" class="glitch" data-text="DH101 : CYBER_ARCHIVE">DH101 : CYBER_ARCHIVE</h1>
       <p class="cyber-subtitle">Denison University // Critical Making, AI Reflection & Digital Culture</p>
       <p class="cyber-lead">
         Welcome to the central datastream for DH 101. Exploring the intersection of digital humanities, 
@@ -48,24 +85,24 @@
       </p>
       
       <div class="hero-actions">
-        <a href="#qualifications" class="cyber-btn cyber-btn-yellow">⚡ View Qualifications</a>
-        <a href="#makes" class="cyber-btn">⚙ Weekly Makes</a>
-        <a href="#reflections" class="cyber-btn cyber-btn-pink">✦ Reflections</a>
-        <a href="pages/about.md" class="cyber-btn">About Dossier</a>
+        <a href="#qualifications" class="cyber-btn cyber-btn-yellow" aria-label="View Qualifications and Credentials section">⚡ View Qualifications</a>
+        <a href="#makes" class="cyber-btn" aria-label="Explore Weekly Makes artifact archive">⚙ Weekly Makes</a>
+        <a href="#reflections" class="cyber-btn cyber-btn-pink" aria-label="Read Weekly Reflections theory essays">✦ Reflections</a>
+        <a href="pages/about.html" class="cyber-btn" aria-label="Read Operator Dossier and About Me page">About Dossier</a>
       </div>
     </section>
 
     <!-- ====================================================================
          SECTION 01: DEDICATED SPOT FOR QUALIFICATIONS & CREDENTIALS
          ==================================================================== -->
-    <section id="qualifications" class="cyber-section">
+    <section id="qualifications" class="cyber-section" aria-labelledby="qualifications-title">
       <div class="section-header yellow">
-        <span class="section-num">[ 01 ]</span>
-        <h2 class="section-title" style="color: var(--neon-yellow);">QUALIFICATIONS & CREDENTIALS</h2>
+        <span class="section-num" aria-hidden="true">[ 01 ]</span>
+        <h2 id="qualifications-title" class="section-title" style="color: var(--neon-yellow);">QUALIFICATIONS & CREDENTIALS</h2>
       </div>
 
       <div class="qualifications-card">
-        <span class="qualifications-badge">VERIFIED_DOSSIER // ACCESS_GRANTED</span>
+        <span class="qualifications-badge" aria-label="Status: Verified Dossier Access Granted">VERIFIED_DOSSIER // ACCESS_GRANTED</span>
         
         <p style="color: var(--text-cyan); font-family: var(--font-mono); font-size: 0.95rem; margin-bottom: 0.5rem;">
           OPERATOR PROFILE // AIDAN SMITH [DENISON UNIVERSITY]
@@ -84,7 +121,6 @@
             <h3 class="qualification-title">Denison University</h3>
             <div class="qualification-meta">Class of 2026 / 2027 • Granville, OH</div>
             <p class="qualification-desc">
-              <!-- [EDIT HERE: Add your specific major, minors, concentration, and relevant coursework] -->
               Pursuing undergraduate studies with emphasis in Digital Humanities, critical technology studies, and interactive media.
             </p>
             <div class="skills-tags">
@@ -100,7 +136,6 @@
             <h3 class="qualification-title">Technical Competencies</h3>
             <div class="qualification-meta">Digital Tools & Methodologies</div>
             <p class="qualification-desc">
-              <!-- [EDIT HERE: Add or modify your technical proficiencies, tools, software, and methods] -->
               Hands-on workflow with digital humanities tooling, markdown publication pipelines, version control, and AI evaluation.
             </p>
             <div class="skills-tags">
@@ -119,7 +154,6 @@
             <h3 class="qualification-title">Research & Making</h3>
             <div class="qualification-meta">Hands-on Laboratory & Fabrication</div>
             <p class="qualification-desc">
-              <!-- [EDIT HERE: Add your research projects, campus activities, internships, or studio works] -->
               Author of weekly digital humanities artifacts, reverse-engineering digital objects, multimodal analysis, and interactive storytelling.
             </p>
             <div class="skills-tags">
@@ -135,7 +169,6 @@
             <h3 class="qualification-title">Certifications & Honors</h3>
             <div class="qualification-meta">Academic & Professional Merit</div>
             <p class="qualification-desc">
-              <!-- [EDIT HERE: Add honors, dean's list, certifications, leadership roles, or society memberships] -->
               Academic honors, collaborative research participation, community engagement, and digital ethics compliance.
             </p>
             <div class="skills-tags">
@@ -152,10 +185,10 @@
           <div>
             <strong>// SPOT RESERVED FOR QUALIFICATIONS EXPANSION:</strong>
             <span style="opacity: 0.85; margin-left: 0.5rem;">
-              You can customize or add items anytime in <code>index.html</code> (lines with <code>&lt;!-- [EDIT HERE] --&gt;</code>) or in <code>pages/about.md</code>!
+              You can customize or add items anytime in <code>index.html</code> or in <code>pages/about.md</code>!
             </span>
           </div>
-          <a href="pages/about.md" class="cyber-btn cyber-btn-yellow" style="font-size: 0.75rem; padding: 0.4rem 0.8rem;">
+          <a href="pages/about.html" class="cyber-btn cyber-btn-yellow" style="font-size: 0.75rem; padding: 0.4rem 0.8rem;" aria-label="Edit qualifications in About Dossier page">
             Edit In About Dossier →
           </a>
         </div>
@@ -166,10 +199,10 @@
     <!-- ====================================================================
          SECTION 02: WEEKLY MAKES (LABS / ARTIFACTS)
          ==================================================================== -->
-    <section id="makes" class="cyber-section">
+    <section id="makes" class="cyber-section" aria-labelledby="makes-title">
       <div class="section-header">
-        <span class="section-num">[ 02 ]</span>
-        <h2 class="section-title">WEEKLY MAKES // ARTIFACT ARCHIVE</h2>
+        <span class="section-num" aria-hidden="true">[ 02 ]</span>
+        <h2 id="makes-title" class="section-title">WEEKLY MAKES // ARTIFACT ARCHIVE</h2>
       </div>
 
       <div class="cyber-grid">
@@ -181,7 +214,7 @@
           </div>
           <h3 class="card-title">Reverse Engineering</h3>
           <p class="card-desc">Deconstructing digital & analog artifacts, documenting fabrication logic and AI attribution.</p>
-          <a href="makes/week01.md" class="card-link">Access Log →</a>
+          <a href="makes/week01.html" class="card-link" aria-label="Access Week 01 Make Log: Reverse Engineering">Access Week 01 Log <span class="sr-only">: Reverse Engineering</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -191,7 +224,7 @@
           </div>
           <h3 class="card-title">Digital Making 03</h3>
           <p class="card-desc">Applied digital humanities making exercise, process documentation, and tool exploration.</p>
-          <a href="makes/week03.md" class="card-link">Access Log →</a>
+          <a href="makes/week03.html" class="card-link" aria-label="Access Week 03 Make Log: Selfie and Identity">Access Week 03 Log <span class="sr-only">: Selfie and Identity</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -201,7 +234,7 @@
           </div>
           <h3 class="card-title">Digital Making 04</h3>
           <p class="card-desc">Iterative prototyping, multimedia integration, and technological synthesis.</p>
-          <a href="makes/week04.md" class="card-link">Access Log →</a>
+          <a href="makes/week04.html" class="card-link" aria-label="Access Week 04 Make Log: Comic and Storytelling">Access Week 04 Log <span class="sr-only">: Comic and Storytelling</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -211,7 +244,7 @@
           </div>
           <h3 class="card-title">Digital Making 05</h3>
           <p class="card-desc">Textual encoding, critical data visualization, and interactive interface design.</p>
-          <a href="makes/week05.md" class="card-link">Access Log →</a>
+          <a href="makes/week05.html" class="card-link" aria-label="Access Week 05 Make Log: GIF and Remix Culture">Access Week 05 Log <span class="sr-only">: GIF and Remix Culture</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -221,7 +254,7 @@
           </div>
           <h3 class="card-title">Digital Making 06</h3>
           <p class="card-desc">Spatial mapping, geospatial narratives, and cultural heritage exploration.</p>
-          <a href="makes/week06.md" class="card-link">Access Log →</a>
+          <a href="makes/week06.html" class="card-link" aria-label="Access Week 06 Make Log: Text and Distant Reading">Access Week 06 Log <span class="sr-only">: Text and Distant Reading</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -231,7 +264,7 @@
           </div>
           <h3 class="card-title">Digital Making 07</h3>
           <p class="card-desc">Mid-semester portfolio integration and deep algorithmic critique.</p>
-          <a href="makes/week07.md" class="card-link">Access Log →</a>
+          <a href="makes/week07.html" class="card-link" aria-label="Access Week 07 Make Log: Mapping AI Worlds">Access Week 07 Log <span class="sr-only">: Mapping AI Worlds</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -241,7 +274,7 @@
           </div>
           <h3 class="card-title">Digital Making 08</h3>
           <p class="card-desc">Data mining, web scraping, and corpus linguistics analysis.</p>
-          <a href="makes/week08.md" class="card-link">Access Log →</a>
+          <a href="makes/week08.html" class="card-link" aria-label="Access Week 08 Make Log: Networks of Knowledge and Power">Access Week 08 Log <span class="sr-only">: Networks of Knowledge and Power</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -251,7 +284,7 @@
           </div>
           <h3 class="card-title">Digital Making 09</h3>
           <p class="card-desc">Computational text analysis and generative storytelling frameworks.</p>
-          <a href="makes/week09.md" class="card-link">Access Log →</a>
+          <a href="makes/week09.html" class="card-link" aria-label="Access Week 09 Make Log: Computational Text Analysis">Access Week 09 Log <span class="sr-only">: Computational Text Analysis</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -261,7 +294,7 @@
           </div>
           <h3 class="card-title">Digital Making 10</h3>
           <p class="card-desc">Physical computing, 3D modeling, or digital fabrication experiments.</p>
-          <a href="makes/week10.md" class="card-link">Access Log →</a>
+          <a href="makes/week10.html" class="card-link" aria-label="Access Week 10 Make Log: Physical Computing and 3D Modeling">Access Week 10 Log <span class="sr-only">: Physical Computing and 3D Modeling</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -271,7 +304,7 @@
           </div>
           <h3 class="card-title">Digital Making 11</h3>
           <p class="card-desc">Network analysis, graph structures, and linked data relationships.</p>
-          <a href="makes/week11.md" class="card-link">Access Log →</a>
+          <a href="makes/week11.html" class="card-link" aria-label="Access Week 11 Make Log: Network Analysis and Graph Structures">Access Week 11 Log <span class="sr-only">: Network Analysis and Graph Structures</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -281,7 +314,7 @@
           </div>
           <h3 class="card-title">Digital Making 12</h3>
           <p class="card-desc">Capstone prototype testing and digital exhibition development.</p>
-          <a href="makes/week12.md" class="card-link">Access Log →</a>
+          <a href="makes/week12.html" class="card-link" aria-label="Access Week 12 Make Log: Capstone Prototype Testing">Access Week 12 Log <span class="sr-only">: Capstone Prototype Testing</span> →</a>
         </article>
 
         <article class="cyber-card">
@@ -291,7 +324,7 @@
           </div>
           <h3 class="card-title">Digital Making 13</h3>
           <p class="card-desc">Final synthesis, portfolio showcase, and peer critique presentation.</p>
-          <a href="makes/week13.md" class="card-link">Access Log →</a>
+          <a href="makes/week13.html" class="card-link" aria-label="Access Week 13 Make Log: Final Synthesis and Portfolio Showcase">Access Week 13 Log <span class="sr-only">: Final Synthesis and Portfolio Showcase</span> →</a>
         </article>
 
       </div>
@@ -300,10 +333,10 @@
     <!-- ====================================================================
          SECTION 03: WEEKLY REFLECTIONS
          ==================================================================== -->
-    <section id="reflections" class="cyber-section">
+    <section id="reflections" class="cyber-section" aria-labelledby="reflections-title">
       <div class="section-header pink">
-        <span class="section-num">[ 03 ]</span>
-        <h2 class="section-title" style="color: var(--neon-pink);">WEEKLY REFLECTIONS // CRITICAL THOUGHT</h2>
+        <span class="section-num" aria-hidden="true">[ 03 ]</span>
+        <h2 id="reflections-title" class="section-title" style="color: var(--neon-pink);">WEEKLY REFLECTIONS // CRITICAL THOUGHT</h2>
       </div>
 
       <div class="cyber-grid">
@@ -315,7 +348,7 @@
           </div>
           <h3 class="card-title">What is Making in AI?</h3>
           <p class="card-desc">What counts as “making” in the age of AI? Gained and lost dimensions when machines participate.</p>
-          <a href="reflections/week01.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week01.html" class="card-link" aria-label="Read Reflection 01: What is Making in AI?">Read Reflection 01 <span class="sr-only">: What is Making in AI?</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -325,7 +358,7 @@
           </div>
           <h3 class="card-title">Algorithmic Agency</h3>
           <p class="card-desc">Human intent vs automated systems in digital humanities praxis.</p>
-          <a href="reflections/week02.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week02.html" class="card-link" aria-label="Read Reflection 02: Algorithmic Agency">Read Reflection 02 <span class="sr-only">: Algorithmic Agency</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -335,7 +368,7 @@
           </div>
           <h3 class="card-title">Digital Materiality</h3>
           <p class="card-desc">Evaluating the physical substrates, energy costs, and weight of computation.</p>
-          <a href="reflections/week03.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week03.html" class="card-link" aria-label="Read Reflection 03: Digital Materiality">Read Reflection 03 <span class="sr-only">: Digital Materiality</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -345,7 +378,7 @@
           </div>
           <h3 class="card-title">Critical Data Studies</h3>
           <p class="card-desc">Data provenance, collection bias, and historical silences in the archive.</p>
-          <a href="reflections/week04.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week04.html" class="card-link" aria-label="Read Reflection 04: Critical Data Studies">Read Reflection 04 <span class="sr-only">: Critical Data Studies</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -355,7 +388,7 @@
           </div>
           <h3 class="card-title">Surveillance & Power</h3>
           <p class="card-desc">Who observes, who is indexed, and how technology mirrors power structures.</p>
-          <a href="reflections/week05.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week05.html" class="card-link" aria-label="Read Reflection 05: Surveillance and Power">Read Reflection 05 <span class="sr-only">: Surveillance and Power</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -365,7 +398,7 @@
           </div>
           <h3 class="card-title">Geospatial Ethics</h3>
           <p class="card-desc">Mapping contested spaces, borders, and spatial justice in DH.</p>
-          <a href="reflections/week06.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week06.html" class="card-link" aria-label="Read Reflection 06: Geospatial Ethics">Read Reflection 06 <span class="sr-only">: Geospatial Ethics</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -375,7 +408,7 @@
           </div>
           <h3 class="card-title">Midterm Synthesis</h3>
           <p class="card-desc">Reviewing personal philosophy, habits of mind, and technical evolutions.</p>
-          <a href="reflections/week07.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week07.html" class="card-link" aria-label="Read Reflection 07: Midterm Synthesis">Read Reflection 07 <span class="sr-only">: Midterm Synthesis</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -385,7 +418,7 @@
           </div>
           <h3 class="card-title">Labor in Machine Learning</h3>
           <p class="card-desc">Ghost work, data annotation, and human infrastructure behind foundation models.</p>
-          <a href="reflections/week08.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week08.html" class="card-link" aria-label="Read Reflection 08: Labor in Machine Learning">Read Reflection 08 <span class="sr-only">: Labor in Machine Learning</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -395,7 +428,7 @@
           </div>
           <h3 class="card-title">Curation as Creative Act</h3>
           <p class="card-desc">Editorial choices, generative prompt curation, and artistic boundaries.</p>
-          <a href="reflections/week09.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week09.html" class="card-link" aria-label="Read Reflection 09: Curation as Creative Act">Read Reflection 09 <span class="sr-only">: Curation as Creative Act</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -405,7 +438,7 @@
           </div>
           <h3 class="card-title">Physical vs Digital</h3>
           <p class="card-desc">Tactile knowledge, tactile resistance, and embodied computing.</p>
-          <a href="reflections/week10.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week10.html" class="card-link" aria-label="Read Reflection 10: Physical vs Digital">Read Reflection 10 <span class="sr-only">: Physical vs Digital</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -415,7 +448,7 @@
           </div>
           <h3 class="card-title">Algorithmic Accountability</h3>
           <p class="card-desc">Auditing outputs, bias mitigation, and human oversight frameworks.</p>
-          <a href="reflections/week11.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week11.html" class="card-link" aria-label="Read Reflection 11: Algorithmic Accountability">Read Reflection 11 <span class="sr-only">: Algorithmic Accountability</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -425,7 +458,7 @@
           </div>
           <h3 class="card-title">Public Humanities</h3>
           <p class="card-desc">Designing digital experiences accessible to broad, non-specialist publics.</p>
-          <a href="reflections/week12.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week12.html" class="card-link" aria-label="Read Reflection 12: Public Humanities">Read Reflection 12 <span class="sr-only">: Public Humanities</span> →</a>
         </article>
 
         <article class="cyber-card pink">
@@ -435,7 +468,7 @@
           </div>
           <h3 class="card-title">Future Horizons</h3>
           <p class="card-desc">Retrospective insights and future trajectory in digital scholarship.</p>
-          <a href="reflections/week13.md" class="card-link">Read Entry →</a>
+          <a href="reflections/week13.html" class="card-link" aria-label="Read Reflection 13: Future Horizons">Read Reflection 13 <span class="sr-only">: Future Horizons</span> →</a>
         </article>
 
       </div>
@@ -444,58 +477,58 @@
     <!-- ====================================================================
          SECTION 04: COURSE DOSSIER & ETHICS PAGES
          ==================================================================== -->
-    <section id="dossier" class="cyber-section">
+    <section id="dossier" class="cyber-section" aria-labelledby="dossier-title">
       <div class="section-header">
-        <span class="section-num">[ 04 ]</span>
-        <h2 class="section-title">CORE DOSSIER & POLICIES</h2>
+        <span class="section-num" aria-hidden="true">[ 04 ]</span>
+        <h2 id="dossier-title" class="section-title">CORE DOSSIER & POLICIES</h2>
       </div>
 
       <div class="pages-grid">
-        <a href="pages/about.md" class="page-chip">
-          <span class="page-chip-icon">◈</span>
+        <a href="pages/about.html" class="page-chip" aria-label="Read About Me and Operator Dossier page">
+          <span class="page-chip-icon" aria-hidden="true">◈</span>
           <div class="page-chip-info">
             <h4>About Me & Dossier</h4>
-            <p>pages/about.md</p>
+            <p>pages/about.html</p>
           </div>
         </a>
 
-        <a href="pages/how-i-use-ai.md" class="page-chip">
-          <span class="page-chip-icon">🤖</span>
+        <a href="pages/how-i-use-ai.html" class="page-chip" aria-label="Read How I Use AI course policy statement">
+          <span class="page-chip-icon" aria-hidden="true">🤖</span>
           <div class="page-chip-info">
             <h4>How I Use AI</h4>
-            <p>pages/how-i-use-ai.md</p>
+            <p>pages/how-i-use-ai.html</p>
           </div>
         </a>
 
-        <a href="pages/sustainability.md" class="page-chip">
-          <span class="page-chip-icon">⚡</span>
+        <a href="pages/sustainability.html" class="page-chip" aria-label="Read Sustainability and Ethics policy statement">
+          <span class="page-chip-icon" aria-hidden="true">⚡</span>
           <div class="page-chip-info">
             <h4>Sustainability & Ethics</h4>
-            <p>pages/sustainability.md</p>
+            <p>pages/sustainability.html</p>
           </div>
         </a>
 
-        <a href="pages/accessibility.md" class="page-chip">
-          <span class="page-chip-icon">♿</span>
+        <a href="pages/accessibility.html" class="page-chip" aria-label="Read Accessibility Statement and WCAG 2.1 AA conformance report">
+          <span class="page-chip-icon" aria-hidden="true">♿</span>
           <div class="page-chip-info">
             <h4>Accessibility Statement</h4>
-            <p>pages/accessibility.md</p>
+            <p>pages/accessibility.html</p>
           </div>
         </a>
 
-        <a href="pages/markdown-guide.md" class="page-chip">
-          <span class="page-chip-icon">✎</span>
+        <a href="pages/markdown-guide.html" class="page-chip" aria-label="Read Markdown writing and formatting reference guide">
+          <span class="page-chip-icon" aria-hidden="true">✎</span>
           <div class="page-chip-info">
             <h4>Markdown Guide</h4>
-            <p>pages/markdown-guide.md</p>
+            <p>pages/markdown-guide.html</p>
           </div>
         </a>
 
-        <a href="ai-log/template-ai-log.md" class="page-chip">
-          <span class="page-chip-icon">📋</span>
+        <a href="ai-log/template-ai-log.html" class="page-chip" aria-label="View AI Interaction Log template">
+          <span class="page-chip-icon" aria-hidden="true">📋</span>
           <div class="page-chip-info">
             <h4>AI Interaction Log</h4>
-            <p>ai-log/template-ai-log.md</p>
+            <p>ai-log/template-ai-log.html</p>
           </div>
         </a>
       </div>
@@ -504,32 +537,18 @@
   </main>
 
   <!-- CYBERPUNK FOOTER -->
-  <footer class="cyber-footer">
+  <footer class="cyber-footer" role="contentinfo">
     <div class="footer-tags">
       <span>// NETWORK: DENISON_DH</span>
       <span>// SECURITY: CIPHER_256</span>
       <span>// SYSTEM: CYBER_OS_v2.0</span>
-      <span>// THEME: CYBERPUNK_NEON</span>
+      <span>// THEME: CYBERPUNK_NEON & SCI-FI_LAB</span>
     </div>
-    <p>© 2026 Aidan Smith // DH101 Spring 2026. Built with precision, critical AI principles, and cyber aesthetics.</p>
+    <p>© 2026 Aidan Smith // DH101 Spring 2026. Built with precision, critical AI principles, and universal accessibility.</p>
   </footer>
 
-  <!-- SCRIPT FOR LIVE CYBER HUD CLOCK -->
-  <script>
-    function updateClock() {
-      const now = new Date();
-      const hours = String(now.getHours()).padStart(2, '0');
-      const minutes = String(now.getMinutes()).padStart(2, '0');
-      const seconds = String(now.getSeconds()).padStart(2, '0');
-      const clockElement = document.getElementById('cyber-clock');
-      if (clockElement) {
-        clockElement.textContent = `${hours}:${minutes}:${seconds} EST`;
-      }
-    }
-    setInterval(updateClock, 1000);
-    updateClock();
-  </script>
+  <!-- CYBER THEME & NAVIGATION INTERACTION -->
+  <script src="assets/js/cyber-theme.js" defer></script>
 
 </body>
 </html>
-

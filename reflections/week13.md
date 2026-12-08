@@ -1,5 +1,7 @@
-> **Markdown help:** See [markdown-guide.md](../pages/markdown-guide.md) for formatting tips and a reflection template.
+# Week 13 Reflection // Futures of AI & Humanity
 
-# Week 13 Reflection
+> **Prompt:** Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
 
-Reflect 13: Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
+---
+
+I imagine AI futures as somewhere in between. On one hand, relying on AI for everything can sound nice. We would never have to do any type of work or physical activity. Along with that, I feel like there could be a big opportunity with AI in sports by allowing for it to be more entertaining. On top of that, implementing AI could introduce us to many different positive effects on our society. For example, the Riemann Hypothesis was always known as being one of the most infamous unsolved math problems; however, OpenAI's model was able to solve the problem in a very short amount of time. These reasons make an AI future seem like a utopia. On the other hand, an AI future could fall into a dystopia of mass unemployment and widespread financial debt. If rapid automation continues the way it was, we may see white-collar and blue-collar jobs at risk. As AI and robotics take over everything from coding, legal analysis, and customer service to warehousing and transportation, millions of workers, especially entry-level graduates inundated with student loans, would lose their earning power while still facing fixed costs like rent, mortgages, and medical bills. Therefore, I see an AI future falling in between a utopia and dystopia.

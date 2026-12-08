@@ -53,6 +53,6 @@ Hello! I am Aidan Smith, a student at Denison University exploring the frontiers
 
 ## Contact & Datastream
 
-- **GitHub:** [eumenes78](https://github.com/eumenes78)
-- **Repository:** [DH101](https://github.com/eumenes78/DH101)
+- **GitHub Profile:** [Aidan Smith on GitHub (eumenes78)](https://github.com/eumenes78)
+- **Course Repository:** [DH101 Project Repository on GitHub](https://github.com/eumenes78/DH101)
 - **Institution Email:** Aidan Smith — Denison University

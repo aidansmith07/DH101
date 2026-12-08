@@ -10,6 +10,16 @@ markdown: kramdown
 kramdown:
   input: GFM
 
+# The styled .html pages in makes/, reflections/, pages/ and ai-log/ are generated
+# from these Markdown sources by scripts/build-pages.ps1. Jekyll must not build the
+# sources too, or both would be written to the same .html path.
+exclude:
+  - "makes/*.md"
+  - "reflections/*.md"
+  - "pages/*.md"
+  - "ai-log/*.md"
+  - scripts
+
 # Automatically apply the cyberpunk default layout to all markdown documents
 defaults:
   - scope:

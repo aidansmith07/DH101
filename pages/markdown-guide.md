@@ -61,7 +61,7 @@ Use relative paths inside the repo.
 
 ## Code and Quotes
 
-```markdown
+````markdown
 Inline `code` in a sentence.
 
 ```
@@ -69,7 +69,7 @@ code fence for multiple lines
 ```
 
 > Blockquotes are great for citing sources.
-```
+````
 
 ## Tables
 
