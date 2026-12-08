@@ -29,7 +29,7 @@ When thinking of the word “making” you tend to think about people building s
 When machines begin to participate in the process of “making”, something intangible is lost. Human made content creates a sense of relatability with the user of the website/project. But when you bring in machines to projects the constant perfection seen takes away from the honest flaws that give a work its purpose, replacing them with a polished, artificial perfection.
 
 ## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+- **Tools used:** Photogrammar (the digital humanities project analyzed)
+- **AI prompts (summary):** N/A
+- **What AI generated:** N/A
+- **What you changed or decided:** I chose Photogrammar, explored its photographer, map and filter views, and worked out what it is made from, the tools behind it, the human labor involved and the argument its design makes.

@@ -34,7 +34,7 @@ The invisible work performed in the work of AI is everything that goes on behind
 The economic value made from this labor flows upward to a small concentration of corporations and investors in the Global North. The large tech companies as stated above are able to capture trillion-dollar valuations of their companies through presenting their AI tools as pure, autonomous software. By having such large salary margins these companies save large amounts of money through the use of labor laws outside of the United States.
 
 ## Attribution & AI Use
-- Tools used: Canva
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+- **Tools used:** [Canva](https://www.canva.com/)
+- **AI prompts (summary):** N/A
+- **What AI generated:** N/A
+- **What you changed or decided:** I researched Foxconn's operations and its workers' health and wage reports, then designed the infographic in a colorful, cartoon style to catch the attention of young and middle-aged adults.

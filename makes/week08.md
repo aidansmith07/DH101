@@ -53,7 +53,7 @@ I have tried to make it accessible by: engineering it to comply with W3C Web Con
 If you encounter barriers, please see the [Accessibility Statement](../pages/accessibility.md#8-feedback-contact-information) for how to reach me.
 
 ## Attribution & AI Use
-- Tools used: Kumu
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+- **Tools used:** [Kumu](https://kumu.io/)
+- **AI prompts (summary):** N/A
+- **What AI generated:** N/A
+- **What you changed or decided:** I built the network in Kumu with myself as the central node, linked it to the apps I use most (YouTube, Instagram, Snapchat, TikTok and Gemini), then to what each app does with my data and the outcomes. I limited the map to my most-used apps and capped how far the data trail goes.

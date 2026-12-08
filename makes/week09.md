@@ -82,7 +82,7 @@ As far as human creativity goes I feel like it is derived from discovery and wha
 I feel like my work falls closer to the human side because I actively used the AI to create something new. I used it as a tool to create something new from my own personal ideas. However the AI would constantly leave the materials that I asked it to remove and only focused on what new to add showing that the AI did play a role in the final product.
 
 ## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+- **Tools used:** An AI image generator
+- **AI prompts (summary):** One base prompt ("create me an image of myself skiing"), then ten follow-up prompts that each added or removed one detail: a black outfit, moguls, Holiday Valley, a double black diamond, pink skis, an audience, the Olympics, a gold medal, Austrian and Swedish opponents, and a backflip.
+- **What AI generated:** All eleven images in the log.
+- **What you changed or decided:** I wrote every prompt and chose each change. I rejected five variations (black outfit, moguls, double black diamond, pink skis and gold medal) and gave a reason for each. The AI often kept details I asked it to remove.
