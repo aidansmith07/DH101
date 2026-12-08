@@ -1,5 +1,16 @@
 # Week 12 – AI & Ecology
 
+## The Artifact
+
+<div style="max-width: 480px;">
+<div style="position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform; border: 1px solid var(--border-cyan);">
+  <iframe title="Canva infographic for Week 12: The True Cost of AI" loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" src="https://www.canva.com/design/DAHcacBJWb4/oIec8hok5cVmrGYJOQNotw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+</div>
+
+<p><small><em><a href="https://www.canva.com/design/DAHcacBJWb4/oIec8hok5cVmrGYJOQNotw/view?utm_content=DAHcacBJWb4&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener noreferrer">The True Cost of AI</a> by Aidan Smith. Infographic made in Canva. If the frame does not load, open it with the link.</em></small></p>
+
 ## Research Documentation
 For my sources I just did a simple google search and went from there. Through this I found the pieces listed below. What was hardest to find was the actual amount of materials and resources were used. Throughout my research I was constantly finding that these massive AI labs and companies don't really disclose the exact amount of resources they are using, making my search difficult. This is because as soon as people find out how much and how they are using the resources people will become very angry.
 
@@ -37,7 +48,7 @@ I feel like who is responsible the most for this is the government along with th
 Currently I do not believe AI is sustainable. In order to create data centers, many materials such as, concrete, land, and water are needed. However, these materials will eventually become scarce due to us having a fixed amount available. As far as ecological trade-offs come I feel it is all about what people value more. For example, global tech firms depend of AI to succeed in order for them to be successful, so in their eyes the ecological trade-offs are worth it. When looking at other professions that are not as involved with technology the trade-offs mean a lot more. Farmers and urban planners who depend on land and water in order to make a living making their jobs become at risk with AI. Planners in drought heavy areas must decide whether to approve zoning and water permits for server farms or preserve limited municipal supplies for housing and agriculture. On top of that farmers need land for livestock, and their animals. With tech companies coming for those resources their careers and life are at risk.
 
 ## Attribution & AI Use
-- Tools used:
+- Tools used: Canva
 - AI prompts (summary):
 - What AI generated:
 - What you changed or decided:
