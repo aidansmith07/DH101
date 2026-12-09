@@ -31,4 +31,4 @@ I feel like who is responsible the most for this is the government along with th
 
 ## AI Help on This Website
 
-I used Claude (Anthropic) to help build this site: converting my pages to styled HTML, fixing links, writing image alt text and card descriptions, compiling my attribution entries from what each make shows, and proofreading grammar. The ideas, arguments, artifacts, and reflections are my own. Every use is listed in my [AI Use Log](../ai-log/ai-use-log.md).
+I used Claude (Anthropic) to help build this site: converting my pages to styled HTML, fixing links, writing image alt text and card descriptions, compiling my attribution entries from what each make shows, and proofreading grammar. After instructor feedback, I also used Claude to research sources for and draft the revised sections of my Week 1, 6, and 7 makes; those makes say so in their attribution boxes. My other artifacts and reflections are my own. Every use is listed in my [AI Use Log](../ai-log/ai-use-log.md).

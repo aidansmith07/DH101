@@ -1,0 +1,7 @@
+﻿Name,Type,Material,Latitude,Longitude,Description,Source
+"Kolwezi, Lualaba (DRC)",Mining,Cobalt,-10.7167,25.4667,"Artisanal and industrial cobalt mines that supply battery makers; Amnesty documented child labor here.",https://www.amnesty.org/en/documents/afr01/3755/2016/en/
+"Salar de Atacama (Chile)",Mining,Lithium (brine),-23.5000,-68.2500,"Lithium brine pumping in the Atacama Desert; Indigenous communities report water shortages.",https://www.nrdc.org/stories/lithium-mining-leaving-chiles-indigenous-communities-high-and-dry-literally
+"Greenbushes, Western Australia",Mining,Lithium (hard rock),-33.8600,116.0600,"One of the world's largest hard-rock lithium mines.",
+"Bayan Obo, Inner Mongolia (China)",Mining,Rare earth elements,41.7800,109.9700,"The world's largest rare earth mining district.",
+"TSMC fabs, Hsinchu (Taiwan)",Manufacturing,Chips (GPUs/AI processors),24.7800,121.0000,"Fabrication of advanced chips used in AI data centers.",
+"Foxconn, Zhengzhou (China)",Labor / assembly,Devices,34.5300,113.8400,"Large device assembly campus; see my Week 11 make on hidden labor at Foxconn.",
