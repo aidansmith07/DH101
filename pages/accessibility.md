@@ -144,7 +144,7 @@ Accessibility is an iterative, ongoing dialogue. If you encounter any barriers, 
 - **Course Operator:** Aidan Smith
 - **Institution:** Denison University — Department of Digital Humanities
 - **Email:** Aidan Smith — Denison University
-- **Code Repository:** [DH101 Project on GitHub](https://github.com/eumenes78/DH101)
-- **Issue Tracking:** [Report an Accessibility Barrier on GitHub](https://github.com/eumenes78/DH101/issues)
+- **Code Repository:** [DH101 Project on GitHub](https://github.com/aidansmith07/DH101)
+- **Issue Tracking:** [Report an Accessibility Barrier on GitHub](https://github.com/aidansmith07/DH101/issues)
 
 *This Accessibility Statement was last reviewed and updated in **October 2026** for Denison University DH 101.*

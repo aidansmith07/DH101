@@ -8,51 +8,42 @@
 
 ## Biography & Interests
 
-Hello! I am Aidan Smith, a student at Denison University exploring the frontiers of Digital Humanities, algorithmic critique, and creative technology. 
+Hello! I am Aidan Smith, a Global Commerce major at Denison University (B.A., expected May 2029) exploring the frontiers of Digital Humanities, algorithmic critique, and creative technology.
 
 <!-- [EDIT HERE: Add a paragraph or two about your background, personal interests, what brought you to DH 101, and your goals for this course.] -->
-*Introduce yourself and your interests here. For example: your focus area, what draws you to the intersection of computing and the humanities, and what you hope to investigate this semester.*
 
 ---
 
 ## Qualifications & Credentials
 
-<!-- ========================================================================
-     [OPEN SPOT FOR YOUR QUALIFICATIONS]
-     Feel free to fill in, replace, or add your specific credentials below!
-     ======================================================================== -->
-
 ### 1. Education & Academic Background
 - **Institution:** Denison University (Granville, OH)
-- **Degree Program:** Bachelor of Arts / Science <!-- [EDIT HERE: Insert your Major(s) and Minor(s)] -->
-- **Expected Graduation:** Class of 2026 / 2027 <!-- [EDIT HERE] -->
+- **Degree Program:** Bachelor of Arts, Global Commerce
+- **Expected Graduation:** May 2029
 - **Relevant Coursework:**
   - *DH 101:* Intro to Digital Humanities & Critical Making
-  - <!-- [EDIT HERE: Add other relevant courses, e.g., Computer Science, Data Analytics, History, Art, etc.] -->
 
 ### 2. Technical & Digital Humanities Proficiencies
-- **Digital Methods:** Text analysis, geospatial mapping, digital archiving, data visualization.
+- **Digital Methods:** Text analysis, geospatial mapping, network visualization, digital archiving, data visualization.
 - **Languages & Web:** HTML5, CSS3 (Cyberpunk styling), Markdown, Git & GitHub.
 - **AI & Emerging Tech:** Prompt engineering, generative model evaluation, attribution frameworks, ethical auditing.
-- **Software / Tools:** VS Code, GitHub Pages, <!-- [EDIT HERE: Add tools like Python, R, Tableau, Voyant Tools, ArcGIS, etc.] -->
+- **Software / Tools:** Microsoft Office (Excel, Word, PowerPoint, Outlook), VS Code, GitHub Pages, Voyant Tools, Google My Maps, Kumu, Twine, Canva.
 
 ### 3. Experience & Project Portfolio
 - **DH101 Critical Making Laboratory (Spring 2026):**
   - Author of 13 weekly making experiments and 13 reflective essays exploring human-machine co-creation.
   - Reverse-engineered digital/physical objects and designed accessible web interfaces.
-- **Campus & Professional Roles:**
-  - <!-- [EDIT HERE: Add student employment, research assistantships, clubs, or internships] -->
-  - *Example:* Student Researcher / Project Contributor at Denison University.
+- **Campus Involvement:**
+  - **Delta Chi Fraternity** (Granville, OH): Member, September 2026–Present
 
 ### 4. Honors, Awards & Certifications
-- <!-- [EDIT HERE: Add Dean's list, scholarships, honors programs, or certifications] -->
-- *Denison University Academic Standing / Honors*
-- *Digital Humanities & AI Ethics Compliance*
+- **Senatorial Commendation:** Recognized by Ohio Senator Nickie J. Antonio for outstanding work ethic and leadership after placing first in the nationwide YEI Pitch Challenge.
+- **Microsoft Office Specialist (MOS) Certified:** Excel, Word, PowerPoint, Outlook.
 
 ---
 
 ## Contact & Datastream
 
-- **GitHub Profile:** [Aidan Smith on GitHub (eumenes78)](https://github.com/eumenes78)
-- **Course Repository:** [DH101 Project Repository on GitHub](https://github.com/eumenes78/DH101)
+- **GitHub Profile:** [Aidan Smith on GitHub (aidansmith07)](https://github.com/aidansmith07)
+- **Course Repository:** [DH101 Project Repository on GitHub](https://github.com/aidansmith07/DH101)
 - **Institution Email:** Aidan Smith — Denison University

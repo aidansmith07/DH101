@@ -2,7 +2,7 @@
 
 > **COURSE:** Digital Humanities 101 — Spring 2026  
 > **INSTITUTION:** Denison University  
-> **OPERATOR:** Aidan Smith ([@eumenes78](https://github.com/eumenes78))  
+> **OPERATOR:** Aidan Smith ([@aidansmith07](https://github.com/aidansmith07))  
 > **SYSTEM STATUS:** `ONLINE` // THEMES: `CYBERPUNK NEON (DARK) & SCI-FI LAB (LIGHT)` // MOBILE: `OPTIMIZED`  
 
 Welcome to the central datastream and web portal for **DH 101: Introduction to Digital Humanities**. This repository hosts an interactive cyberpunk web interface, weekly making lab logs, critical reflection essays, and a verified operator dossier.
