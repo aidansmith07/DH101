@@ -1,4 +1,4 @@
-# Week 4 Reflection // Critical Data Studies & Storytelling
+# Week 4 Reflection // Collaborator, Tool, or Plagiarist?
 
 > **Prompt:** Is AI a collaborator, tool, or plagiarist in storytelling?
 

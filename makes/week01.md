@@ -33,3 +33,5 @@ When machines begin to participate in the process of “making,” something int
 - **AI prompts (summary):** N/A
 - **What AI generated:** N/A
 - **What you changed or decided:** I chose Photogrammar, explored its photographer, map and filter views, and worked out what it is made from, the tools behind it, the human labor involved and the argument its design makes.
+- **Sources:** [Photogrammar](https://photogrammar.org/maps/photographers/CarlMydans), the project analyzed; its photographs come from the Library of Congress FSA-OWI collection.
+- **License:** My writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

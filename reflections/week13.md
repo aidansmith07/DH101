@@ -1,4 +1,4 @@
-# Week 13 Reflection // Futures of AI & Humanity
+# Week 13 Reflection // Imagining AI Futures
 
 > **Prompt:** Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
 

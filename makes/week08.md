@@ -2,7 +2,7 @@
 
 ## The Artifact
 
-<iframe title="Interactive Kumu network visualization for Week 8: Networks of Knowledge and Power" src="https://embed.kumu.io/328d236ddf357f49549d8ec2a4ee1afb" width="940" height="600" frameborder="0" style="width: 100%; max-width: 940px; height: 600px; border: 1px solid var(--border-cyan);">
+<iframe loading="lazy" title="Interactive Kumu network visualization for Week 8: Networks of Knowledge and Power" src="https://embed.kumu.io/328d236ddf357f49549d8ec2a4ee1afb" width="940" height="600" frameborder="0" style="width: 100%; max-width: 940px; height: 600px; border: 1px solid var(--border-cyan);">
   <p><a href="https://embed.kumu.io/328d236ddf357f49549d8ec2a4ee1afb" target="_blank" rel="noopener noreferrer">Open the Week 8 Networks of Knowledge and Power visualization in Kumu</a></p>
 </iframe>
 
@@ -57,3 +57,5 @@ If you encounter barriers, please see the [Accessibility Statement](../pages/acc
 - **AI prompts (summary):** N/A
 - **What AI generated:** N/A
 - **What you changed or decided:** I built the network in Kumu with myself as the central node, linked it to the apps I use most (YouTube, Instagram, Snapchat, TikTok and Gemini), then to what each app does with my data and the outcomes. I limited the map to my most-used apps and capped how far the data trail goes.
+- **Sources:** My own app use; full project on [Kumu](https://kumu.io/smith-a17/make-7-my-personal-network).
+- **License:** Network made with Kumu; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

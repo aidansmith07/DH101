@@ -1,4 +1,4 @@
-# Week 1 Reflection // What is Making in AI?
+# Week 1 Reflection // What Counts as Making?
 
 > **Prompt:** What counts as “making” in the age of AI? What might be gained or lost when machines participate in making?
 

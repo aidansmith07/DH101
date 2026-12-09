@@ -1,4 +1,4 @@
-# Week 11 Reflection // AI & Labor
+# Week 11 Reflection // The Invisible Work of AI
 
 > **Prompt:** Who does the invisible work of AI, and who profits from it?
 

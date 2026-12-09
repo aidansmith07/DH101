@@ -1,4 +1,4 @@
-# Week 12 Reflection // AI & Ecology
+# Week 12 Reflection // Is AI Sustainable?
 
 > **Prompt:** Is AI sustainable? What ecological trade-offs are we willing to accept?
 

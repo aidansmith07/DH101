@@ -1,4 +1,4 @@
-# Week 10 Reflection // Games & Play
+# Week 10 Reflection // AI, Play & Narrative
 
 > **Prompt:** How does AI change our relationship to play, rules, and narrative?
 

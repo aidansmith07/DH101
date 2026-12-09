@@ -38,3 +38,4 @@ The economic value made from this labor flows upward to a small concentration of
 - **AI prompts (summary):** N/A
 - **What AI generated:** N/A
 - **What you changed or decided:** I researched Foxconn's operations and its workers' health and wage reports, then designed the infographic in a colorful, cartoon style to catch the attention of young and middle-aged adults.
+- **License:** Infographic made in Canva and used under Canva's content license; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

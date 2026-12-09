@@ -86,3 +86,5 @@ I feel like my work falls closer to the human side because I actively used the A
 - **AI prompts (summary):** One base prompt ("create me an image of myself skiing"), then ten follow-up prompts that each added or removed one detail: a black outfit, moguls, Holiday Valley, a double black diamond, pink skis, an audience, the Olympics, a gold medal, Austrian and Swedish opponents, and a backflip.
 - **What AI generated:** All eleven images in the log.
 - **What you changed or decided:** I wrote every prompt and chose each change. I rejected five variations (black outfit, moguls, double black diamond, pink skis and gold medal) and gave a reason for each. The AI often kept details I asked it to remove.
+- **Sources:** None beyond my own prompts.
+- **License:** The images were generated with an AI image generator and are used under its terms of service; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

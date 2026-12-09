@@ -35,3 +35,5 @@ However, it can still be used as a tool/collaborator. In my own personal writing
 - **Tool used:** Google Gemini
 - **Human Contribution:** For this make, I told AI what I wanted the story to be about, how I wanted it structured, along with the different topics I wanted to see within the story.
 - **AI Role:** AI created the actual finished product and created all the drawings I requested.
+- **Sources:** None; the story is based on my own experience choosing a school.
+- **License:** The comic was generated with Google Gemini and is used under Google's terms of service; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

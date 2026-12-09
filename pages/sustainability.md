@@ -4,6 +4,12 @@ My research was centered around the mining, manufacturing, operation, and dispos
 
 This research comes from my [Week 12 make: AI & Ecology](../makes/week12.md).
 
+## Steps Taken to Reduce This Site's Footprint
+
+- **Removed unused files:** deleted about 3.9 MB of duplicate images (an old `Images/` folder with copies of my GIF and selfie PNGs that no page used), so every copy of the site's repository is lighter.
+- **Lazy-loaded embeds:** every embedded map, network, game, and infographic (Voyant Tools, Google My Maps, Kumu, Twine, and Canva) now loads only when a visitor scrolls to it, so readers who don't reach it never download it. Images on make pages load the same way.
+- **No trackers:** the site is static HTML and CSS with no analytics or advertising scripts.
+
 ## Sources
 
 1. Crawford, K. (2021). *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence.* Yale University Press.

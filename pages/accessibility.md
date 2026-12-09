@@ -4,7 +4,7 @@
 > **INSTITUTION:** Denison University — Digital Humanities 101 (Spring 2026)  
 > **OPERATOR:** Aidan Smith  
 > **STANDARDS BASELINE:** W3C Web Content Accessibility Guidelines (WCAG) 2.1 Level AA  
-> **LAST EVALUATED & AUDITED:** October 2026  
+> **LAST EVALUATED & AUDITED:** December 2026  
 
 ---
 
@@ -24,7 +24,7 @@ Our accessibility architecture is structured around the four foundational W3C PO
 - **Dual-Mode High-Contrast Color System:** The platform offers two distinct themes:
   - **Cyberpunk Neon (Dark Mode - Default):** Uses deep obsidian surfaces (`#07080d`) paired with radiant cyan (`#00f0ff`), yellow (`#ffe600`), and pink (`#ff007f`) accents, generating contrast ratios up to **20.01:1**.
   - **Clean Sci-Fi Lab (Light Mode):** Specifically calibrated for daylight and high-ambient-light environments. Replaces pure neon with deep high-contrast tones (deep cyber teal `#006f84`, amber `#92400e`, and rich slate `#0f172a`), exceeding the 4.5:1 requirement on both light slate backgrounds and white card surfaces.
-- **Alternative Text for All Visual Media:** Every image, animated GIF, and diagram across Weekly Makes (Weeks 1–8) includes comprehensive, descriptive alternative text that conveys visual composition, artistic style, and critical humanities context to screen-reader users.
+- **Alternative Text for All Visual Media:** Every image, animated GIF, and diagram across all Weekly Makes includes comprehensive, descriptive alternative text that conveys visual composition, artistic style, and critical humanities context to screen-reader users.
 - **Fluid & Scalable Typography:** Headings and body copy leverage CSS `clamp()` and relative units (`rem`), ensuring the layout gracefully reflows up to 200% zoom without horizontal scrolling or text clipping.
 - **Subtle Texture Adaptation:** The decorative CRT scanline overlay automatically reduces opacity from 65% in Dark Mode to 12% in Light Mode, preventing visual noise and eye fatigue.
 
@@ -41,8 +41,8 @@ Our accessibility architecture is structured around the four foundational W3C PO
 - **Predictable Theme Persistence:** Theme choices are saved to `localStorage` and executed pre-DOM-render via inline scripts, completely eliminating jarring visual flashes or sudden luminance shifts.
 
 ### IV. Robust
-- **Assistive Technology Compatibility:** Handcrafted using semantic HTML5, clean CSS custom properties, and standardized ARIA attributes (`aria-expanded`, `aria-label`, `aria-controls`, `aria-hidden`) tested for compatibility with NVDA, VoiceOver, and Orca screen readers.
-- **Accessible Embeds:** Third-party widgets (such as the Voyant Tools distant reading frame in Week 6) include descriptive `title` attributes and clear direct-link fallbacks.
+- **Assistive Technology Compatibility:** Built with semantic HTML5, CSS custom properties, and standard ARIA attributes (`aria-expanded`, `aria-label`, `aria-controls`, `aria-hidden`) so screen readers can identify navigation, buttons, and their states.
+- **Accessible Embeds:** Every third-party embed (Voyant Tools, Google My Maps, Kumu, Twine, and Canva) has a descriptive `title` attribute and a direct link to open it in a new tab.
 
 ---
 
@@ -76,30 +76,24 @@ The following color pairings have been mathematically validated using the **WebA
 
 ---
 
-## 4. Media & Alternative Text Inventory (Weeks 1–8)
+## 4. Media & Alternative Text Inventory (All Makes)
 
-In digital humanities scholarship, images are not mere decorations; they are primary visual texts subject to analysis. Each artifact across Weeks 1 through 8 contains rigorous alternative text:
+In digital humanities scholarship, images are not mere decorations; they are primary visual texts. Every artifact on the site has a text alternative:
 
-1. **Week 01 — Reverse Engineering:**
-   - *Status:* Template configured with accessible alt text guidelines for physical teardowns, microchip layouts, and hardware schematics.
-2. **Week 03 — Selfie & Identity (OpenArt / DALL-E Exploration):**
-   - *Picture 1:* `"AI-generated realistic selfie portrait of a young man with dark brown wavy hair and brown eyes wearing a black crewneck shirt in front of a white door, created using OpenArt to explore algorithmic identity representation."`
-   - *Picture 2:* `"Close-up AI-generated selfie portrait of a young man with dyed textured emerald-green hair, blue eyes, and a silver chain necklace looking directly into the camera against a neutral door background, created with OpenArt testing prompt modifications."`
-   - *Critical Function:* The alt text captures facial features, prompt-induced modifications, and framing to document how generative models enforce normative beauty standards and handle physical prompts.
-3. **Week 04 — Comic & Storytelling (Nilesey Niles Vanishing Meme):**
-   - *Media:* Animated GIF (`assets/tenor.gif`).
-   - *Alt Text:* `"Animated two-panel meme GIF featuring two young men standing outside on a suburban street. The person on the left looks deadpan at the camera beneath a caption reading 'me when my mom asks me to do the dishes', flashes a two-finger peace sign, and dissolves into thin air."`
-   - *Critical Function:* Articulates both the visual sequence, on-screen text, and cultural remix context of digital meme culture.
-4. **Week 05 — GIF & Remix Culture:**
-   - *Status:* Structured template with guidelines for multi-frame animations and temporal remix attributions.
-5. **Week 06 — Text & Distant Reading (Voyant Tools Corpus Reader):**
-   - *Media:* Interactive web iframe.
-   - *Accessible Title:* `title="Voyant Tools Reader interactive digital textual analysis interface for the course corpus"`
-   - *Fallback:* Includes a direct, screen-reader-accessible fallback link with descriptive anchor text opening the corpus directly in a new tab.
-6. **Week 07 — Mapping AI Worlds:**
-   - *Status:* Template configured with cartographic accessibility guidelines for geospatial visualizations and spatial legends.
-7. **Week 08 — Networks of Knowledge & Power:**
-   - *Status:* Template configured with graph accessibility guidelines explaining cluster densities, central hub nodes, and topological power dynamics.
+| Week | Media | Text alternative |
+| :--- | :--- | :--- |
+| 01 — Reverse Engineering | Text only (link to Photogrammar) | Descriptive link text |
+| 03 — Selfie & Identity | 2 AI-generated portraits | Alt text describing hair, eyes, clothing, framing, and the prompt changes between them |
+| 04 — Comic & Storytelling | 6-panel comic | Alt text summarizing the story, plus a full panel-by-panel transcript in an expandable section |
+| 05 — GIF & Remix Culture | Animated meme GIF | Alt text describing the motion and the on-screen caption |
+| 06 — Text & Distant Reading | Voyant embed + 2 screenshots | Embed title and direct link; screenshot alt text includes the actual word counts and Gemini's summary |
+| 07 — Mapping AI Worlds | Google My Maps embed + snapshot | Embed title and direct link; snapshot alt text lists the layers, companies, and routes |
+| 08 — Networks of Knowledge & Power | Kumu embed + snapshot | Embed title and direct link; snapshot alt text lists every node group and how they connect |
+| 09 — Bots & Generators | 11 AI-generated images | Each image has alt text describing what changed from the previous prompt |
+| 10 — Games & Play | Playable Twine game | Embed title and a link to play it full-page; the game itself is text-based |
+| 11 — AI & Labor | Canva infographic embed | Embed title and direct link |
+| 12 — AI & Ecology | Canva infographic embed | Embed title and direct link |
+| 13 — Futures of AI & Humanity | AI-generated image | Alt text describing the scene and the banner text, "SUBMISSION THROUGH CONVENIENCE" |
 
 ---
 
@@ -119,32 +113,42 @@ Ambiguous link text (such as "click here", "read more", or generic "log") severe
 
 ---
 
-## 6. Technical Specifications & Assessment Tools
+## 6. Changes I Made and Why
 
-This website was tested and verified using the following evaluation toolchain:
-- **WebAIM Color Contrast Checker:** Mathematical verification of all `:root` and `[data-theme="light"]` color tokens.
-- **W3C Nu HTML Checker:** Validation of valid HTML5 semantic nesting, ARIA attributes, and document outlines.
-- **axe DevTools (Deque Systems):** Automated scanning for WCAG 2.1 AA violations.
-- **Keyboard Traversal Audits:** Manual verification of sequential Tab order, skip link functionality, and visual `:focus-visible` rings.
-
----
-
-## 7. Known Limitations & Ongoing Roadmap
-
-While the website strives for total conformance, the following areas represent ongoing enhancement opportunities:
-- **Third-Party Interactive Frames:** External tools like Voyant Tools are hosted on third-party servers. While our iframe includes accessible titles and fallback links, the internal interface of external servers remains beyond our direct codebase control.
-- **Future Audio/Video Transcripts:** Any future podcast or video submissions will include synchronized captions and complete text transcripts.
+- **Descriptive card links:** the homepage cards originally all said "Access Log →". I gave every card a unique label (for example, "Access Week 03 Log: Selfie and Identity") so screen-reader users browsing a list of links know where each one goes.
+- **Card titles that match the content:** the cards first had placeholder titles like "Digital Making 03". I replaced them with each make's and reflection's real title so every user knows what they are opening.
+- **Alt text for every image:** I wrote descriptions that include what matters for the argument, such as the word counts in the Voyant screenshot and the banner text in my Week 13 image, not just "screenshot".
+- **A transcript for the comic:** the Week 4 comic's speech bubbles are part of the image, so I added a panel-by-panel transcript that screen readers can read.
+- **Titles and direct links for embeds:** every iframe has a title and a link to open the tool in a new tab, in case the embed doesn't load or isn't accessible.
+- **Heading order:** I fixed the homepage so headings go in order (H1, then H2, then H3) without skipping levels, which screen readers use to navigate.
+- **A helpful 404 page:** old links to `.md` files now redirect to the right page instead of a dead end.
 
 ---
 
-## 8. Feedback & Contact Information
+## 7. How This Site Was Checked
+
+- **Color contrast:** every text color in both themes was checked against its background using the WCAG relative-luminance formula (the results are in the table above). Every text color passes AA. The purple accent (`#9d00ff`, 3.69 : 1 in dark mode) is used only for decoration, never for text.
+- **Automated page checks (December 2026):** every page was scanned for images missing alt text, iframes missing titles, skipped heading levels, and broken internal and external links. No issues remained after the fixes above.
+- **Code review:** confirmed that the skip link, `:focus-visible` outlines, `prefers-reduced-motion` support, and the mobile menu's Escape key are present on every page.
+
+---
+
+## 8. Known Limitations & Ongoing Roadmap
+
+- **Third-party embeds:** Voyant Tools, Google My Maps, Kumu, and Canva run on other companies' servers. My embeds have titles and direct links, but I can't control how accessible those tools are inside the frame.
+- **Infographic text:** the Week 11 and Week 12 Canva infographics are images inside an embed, so their text isn't available to screen readers. Adding a text version of each is my next step.
+- **Future audio/video:** any future audio or video will include captions and a transcript.
+
+---
+
+## 9. Feedback & Contact Information
 
 Accessibility is an iterative, ongoing dialogue. If you encounter any barriers, difficulty accessing content, or wish to suggest improvements, please reach out:
 
 - **Course Operator:** Aidan Smith
-- **Institution:** Denison University — Department of Digital Humanities
+- **Institution:** Denison University
 - **Email:** Aidan Smith — Denison University
 - **Code Repository:** [DH101 Project on GitHub](https://github.com/aidansmith07/DH101)
 - **Issue Tracking:** [Report an Accessibility Barrier on GitHub](https://github.com/aidansmith07/DH101/issues)
 
-*This Accessibility Statement was last reviewed and updated in **October 2026** for Denison University DH 101.*
+*This Accessibility Statement was last reviewed and updated in **December 2026** for Denison University DH 101.*

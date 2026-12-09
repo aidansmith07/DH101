@@ -1,4 +1,4 @@
-# Week 2 Reflection // Algorithmic Agency
+# Week 2 Reflection // Can AI Define Us?
 
 > **Prompt:** Can AI help us define what it means to be human, or does it reduce us to patterns?
 

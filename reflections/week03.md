@@ -1,4 +1,4 @@
-# Week 3 Reflection // Digital Materiality & Authenticity
+# Week 3 Reflection // Authenticity & AI
 
 > **Prompt:** What does “authenticity” mean when identity is co-constructed with AI?
 

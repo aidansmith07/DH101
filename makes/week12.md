@@ -52,3 +52,4 @@ Currently I do not believe AI is sustainable. In order to create data centers, m
 - **AI prompts (summary):** N/A
 - **What AI generated:** N/A
 - **What you changed or decided:** I researched AI's environmental cost through Google searches and the sources listed above, then turned that research into the infographic *The True Cost of AI*.
+- **License:** Infographic made in Canva and used under Canva's content license; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

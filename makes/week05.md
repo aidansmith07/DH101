@@ -22,3 +22,4 @@ Personally, I feel that no one can actually claim to own AI-generated art. I fee
 - **What the AI generated:** N/A
 - **What you changed, edited, or remixed:** I found the gif and personally thought of a funny line that would go well with it.
 - **Sources of any reused material (if applicable):** N/A
+- **License:** The original GIF comes from [Tenor](https://tenor.com/) and is used under Tenor's terms of service; the caption and my writing are shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

@@ -977,6 +977,7 @@ code, pre, .mono {
   flex-shrink: 0;
 }
 
+.page-chip-info h3,
 .page-chip-info h4 {
   font-size: 0.95rem;
   color: var(--heading-color);

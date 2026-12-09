@@ -19,3 +19,5 @@ While the AI did great with some features, there are still some features that ne
   2. *I am a green haired male with a long face and blue eyes. I have medium length hair and make the selfie centered on my face. Make my hair a little shorter and slightly curlier i also have the fattest face known to mankind*
 - **What AI generated:** Two photorealistic front-facing digital portraits attempting to replicate facial geometry, hair texture, and styling based on text prompts.
 - **What you changed or decided:** Iterated on hair color and facial prompts to assess algorithmic bias and normative beauty standards in AI generation.
+- **Sources:** None beyond my own prompts.
+- **License:** The images were generated with DALL-E via OpenArt and are used under OpenArt's terms of service; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

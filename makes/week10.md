@@ -4,7 +4,7 @@
 
 ### Denison Interview (Twine interactive story)
 
-<iframe title="Playable Twine interactive story for Week 10: Denison Interview, a choose-your-path admissions interview game" src="../assets/makes/week10/denison-interview.html" width="900" height="620" style="width: 100%; max-width: 900px; height: 620px; border: 1px solid var(--border-cyan); background: #000;">
+<iframe loading="lazy" title="Playable Twine interactive story for Week 10: Denison Interview, a choose-your-path admissions interview game" src="../assets/makes/week10/denison-interview.html" width="900" height="620" style="width: 100%; max-width: 900px; height: 620px; border: 1px solid var(--border-cyan); background: #000;">
   <p><a href="../assets/makes/week10/denison-interview.html" target="_blank" rel="noopener">Play the Denison Interview Twine game in a new tab</a></p>
 </iframe>
 
@@ -34,3 +34,6 @@ AI changes our relationship by shifting us to access more options. When playing 
 - For this make, I had Gemini assist me with the story and some aspects of it. Gemini only played a small role in the finished product of my game.
 - What I had Gemini do was run my rough draft of my story to see if it could make different aspects of the game sound better. The most noticeable one was “The Fall leaves crunching behind you.” I also used it to explain some functions within Twinery.
 - I use AI to assist in my work but not do my work for me. I feel when you begin to have AI do your work for you then you are submitting yourself to dependency on outside work rather than your own.
+- **AI prompts (summary):** Asked Gemini for alternate outcomes for different choices, to improve the wording of my rough draft, and to explain functions in Twine.
+- **Sources:** My own Denison admissions interview experience.
+- **License:** Game built in [Twine](https://twinery.org/) (Harlowe); the game and my writing are shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

@@ -1,4 +1,4 @@
-# Week 9 Reflection // Bots & Generators
+# Week 9 Reflection // Creativity & Generative AI
 
 > **Prompt:** What is creativity when AI can generate endlessly? Where is the human in generative work?
 

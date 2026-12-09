@@ -2,7 +2,7 @@
 
 ## The Artifact
 
-<iframe title="Voyant Tools Reader interactive digital textual analysis interface for the course corpus" style="width: 100%; max-width: 600px; height: 380px; border: 1px solid var(--border-cyan);" src="https://voyant-tools.org/tool/Reader/?skipToDocId=db6220cdde0973b73700d00e33292d17&corpus=9048bf050d0b8ab2ba5a886ee3a03eff">
+<iframe loading="lazy" title="Voyant Tools Reader interactive digital textual analysis interface for the course corpus" style="width: 100%; max-width: 600px; height: 380px; border: 1px solid var(--border-cyan);" src="https://voyant-tools.org/tool/Reader/?skipToDocId=db6220cdde0973b73700d00e33292d17&corpus=9048bf050d0b8ab2ba5a886ee3a03eff">
   <p><a href="https://voyant-tools.org/tool/Reader/?skipToDocId=db6220cdde0973b73700d00e33292d17&corpus=9048bf050d0b8ab2ba5a886ee3a03eff" target="_blank" rel="noopener noreferrer">Open Voyant Tools Reader textual analysis interface directly in a new tab</a></p>
 </iframe>
 
@@ -29,3 +29,4 @@ Voyant and GPT imagine “meaning” differently because neither of them have th
   - Source: [https://www.gutenberg.org/cache/epub/1063/pg1063.txt](https://www.gutenberg.org/cache/epub/1063/pg1063.txt)
 - **Tools Used:** Voyant, Google Gemini
 - **What Each Tool Could Not Do:** Neither tool was able to tell me what the atmosphere of the piece was like or what the bigger meaning of the piece was.
+- **License:** *The Cask of Amontillado* is in the public domain (Project Gutenberg); screenshots of Voyant Tools and Gemini are included for commentary; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

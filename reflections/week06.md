@@ -1,4 +1,4 @@
-# Week 6 Reflection // Geospatial Ethics & Distant Reading
+# Week 6 Reflection // When Machines Read for Us
 
 > **Prompt:** What do we gain or lose when machines “read” literature for us?
 

@@ -1,4 +1,4 @@
-# Week 8 Reflection // Labor in Machine Learning & AI Networks
+# Week 8 Reflection // Visibility in AI Networks
 
 > **Prompt:** Who is visible or invisible in AI networks? How does visualization reveal or obscure power?
 

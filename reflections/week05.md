@@ -1,4 +1,4 @@
-# Week 5 Reflection // Surveillance & Remix Culture
+# Week 5 Reflection // Who Owns AI-Made Art?
 
 > **Prompt:** How does AI alter authorship and remix culture? Who owns AI-made art?
 

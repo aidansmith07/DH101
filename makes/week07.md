@@ -2,7 +2,7 @@
 
 ## The Artifact
 
-<iframe title="Interactive Google My Maps visualization for Week 7: Mapping AI Worlds" src="https://www.google.com/maps/d/u/0/embed?mid=1hykT0cXOLvW01kGqhHoKNpbwIpns73o&ehbc=2E312F" width="640" height="480" style="width: 100%; max-width: 640px; height: 480px; border: 1px solid var(--border-cyan);">
+<iframe loading="lazy" title="Interactive Google My Maps visualization for Week 7: Mapping AI Worlds" src="https://www.google.com/maps/d/u/0/embed?mid=1hykT0cXOLvW01kGqhHoKNpbwIpns73o&ehbc=2E312F" width="640" height="480" style="width: 100%; max-width: 640px; height: 480px; border: 1px solid var(--border-cyan);">
   <p><a href="https://www.google.com/maps/d/u/0/viewer?mid=1hykT0cXOLvW01kGqhHoKNpbwIpns73o" target="_blank" rel="noopener noreferrer">Open the Week 7 Mapping AI Worlds interactive map in Google My Maps</a></p>
 </iframe>
 
@@ -45,3 +45,5 @@ In terms of the environment, AI heavily takes away from the natural resources fo
   - “OpenAI, Oracle, and SoftBank Expand Stargate with Five New AI Data Center Sites.” OpenAI, 21 Oct. 2026, <https://openai.com/index/five-new-stargate-sites/>.
   - “US Data Center Map — Project List & Tracker.” Cleanview, <https://cleanview.co/data-centers/us>. Accessed 21 Oct. 2026.
   - Where Is Meta Headquarters? Main Office Address and Global Locations. <https://www.zoominfo.com/hq/meta-office-address/559324152>. Accessed 21 Oct. 2026.
+- **AI prompts (summary):** Background questions about the companies, including who pays for their data centers.
+- **License:** Map made with Google My Maps (map data © Google); my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

@@ -1,4 +1,4 @@
-# Week 7 Reflection // Midterm Synthesis & AI Geographies
+# Week 7 Reflection // AI’s Global Geographies
 
 > **Prompt:** How does AI reshape global geographies of power, labor, and environment?
 
