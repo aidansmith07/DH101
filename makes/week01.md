@@ -1,21 +1,21 @@
 # Week 1 – Reverse Engineering
 
 ## Project Chosen
-**Photogrammer**: [https://photogrammar.org/maps/photographers/CarlMydans](https://photogrammar.org/maps/photographers/CarlMydans)
+**Photogrammar**: [https://photogrammar.org/maps/photographers/CarlMydans](https://photogrammar.org/maps/photographers/CarlMydans)
 
 ## The Artifact
 
 ### 1. What Is Being Made?
-Photogrammer is an interactive website that allows you to view different photos many photographers have taken across the years 1935-1945. Along with that it gives you an exact number of photos taken by these photographers and where. Photogrammar creates an interactive experience for users where they are able to explore America during the great depression.
+Photogrammar is an interactive website that allows you to view different photos many photographers have taken across the years 1935–1945. Along with that, it gives you an exact number of photos taken by these photographers and where. Photogrammar creates an interactive experience for users where they are able to explore America during the Great Depression.
 
 ### 2. What Is the Project Made From? (Data)
-The data in photogrammar consists of Individual Photographs, The photographers presented in the project, Country, States, Counties, and Time(Years). All of the photographs used in photogrammar came from the Farm service agency and Office of War agencies of the U.S. Federal Government between 1935 and 1943. What appears to be missing is the titles of each photograph all that is shown is the description of the picture.
+The data in Photogrammar consists of individual photographs, the photographers presented in the project, country, states, counties, and time (years). All of the photographs used in photogrammar came from the Farm Security Administration and Office of War Information agencies of the U.S. federal government between 1935 and 1943. What appears to be missing are the titles of the photographs; all that is shown is a description of each picture.
 
 ### 3. Tools, Algorithms, or Systems
-Photogrammar uses a web based platformer initially developed at Yale University. AI is primarily used in the development and backend research. The steps that feel guided include using the different filter options when using the search tool, clicking through each state and seeing the different photographs. The automated steps include. Automatically reading the number of pictures taken and their year when clicking on a photographer, automatically showing you where the pictures were taken in the states and counties.
+Photogrammar uses a web-based platform initially developed at Yale University. AI is primarily used in the development and backend research. The steps that feel guided include using the different filter options when using the search tool, clicking through each state and seeing the different photographs. The automated steps include automatically reading the number of pictures taken and their year when clicking on a photographer, and automatically showing you where the pictures were taken in the states and counties.
 
 ### 4. Human Labor & Decisions
-The cleaning/categorization aspect of photogrammar’s aspect is a result of multiple peoples work across the decade. First by Paul Vanderbilt & the FSA-OWI Staff in the 1940s, then the data was passed over to the library of congress, and finally it was passed over to the Photogrammar staff in recent years. The human judgement is shown by which photographs were decided to be used and not used based on how the Photogrammar team wanted to portray the area that was being looked at.
+The cleaning/categorization aspect of Photogrammar is a result of multiple people’s work across the decades. First by Paul Vanderbilt and the FSA-OWI staff in the 1940s, then the data was passed over to the Library of Congress, and finally it was passed over to the Photogrammar staff in recent years. The human judgement is shown by which photographs were decided to be used and not used based on how the Photogrammar team wanted to portray the area that was being looked at.
 
 ### 5. Design as Argument
 Photogrammar is able to filter through thousands of different photographs in less than a second. This creates a fast and easy way to access a certain picture that the user is trying to look for.
@@ -24,9 +24,9 @@ Photogrammar is able to filter through thousands of different photographs in les
 
 > **Prompt:** What counts as “making” in this project? What changes when machines participate in making?
 
-When thinking of the word “making” you tend to think about people building something for a more practical society. However, in this particular project the “making” is the experience the project creates for the user. Photogrammer is an interactive website that allows you to view different photos many photographers have taken across the years 1935-1945. Along with that it gives you an exact number of photos taken by these photographers and a location on them. Photogrammar creates a different kind of experience for users where they are able to explore America during the Great Depression and view the different styles of living during that period.
+When thinking of the word “making,” you tend to think about people building something for a more practical society. However, in this particular project, the “making” is the experience the project creates for the user. Photogrammar is an interactive website that allows you to view different photos many photographers have taken across the years 1935–1945. Along with that, it gives you an exact number of photos taken by these photographers and a location on them. Photogrammar creates a different kind of experience for users where they are able to explore America during the Great Depression and view the different styles of living during that period.
 
-When machines begin to participate in the process of “making”, something intangible is lost. Human made content creates a sense of relatability with the user of the website/project. But when you bring in machines to projects the constant perfection seen takes away from the honest flaws that give a work its purpose, replacing them with a polished, artificial perfection.
+When machines begin to participate in the process of “making,” something intangible is lost. Human-made content creates a sense of relatability with the user of the website/project. But when you bring machines into projects, the constant perfection seen takes away from the honest flaws that give a work its purpose, replacing them with a polished, artificial perfection.
 
 ## Attribution & AI Use
 - **Tools used:** Photogrammar (the digital humanities project analyzed)

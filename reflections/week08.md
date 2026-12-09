@@ -4,9 +4,9 @@
 
 ---
 
-When it comes to AI networks there is a lot that is visible and what is not. The companies like OpenAI, Google, and Microsoft all act as the faces of these networks and the names they possess are what are most visible in these networks. I feel when using an AI network what is primarily visible is the bot you engage with. These bots allow for a human-like connection allowing it to be very clear within the AI network. Also the more these bots are interacted with, the more they understand how humans act. 
+When it comes to AI networks there is a lot that is visible and a lot that is not. The companies like OpenAI, Google, and Microsoft all act as the faces of these networks and the names they possess are what are most visible in these networks. I feel when using an AI network what is primarily visible is the bot you engage with. These bots allow for a human-like connection allowing it to be very clear within the AI network. Also, the more these bots are interacted with, the more they understand how humans act. 
 
-The next thing that is visible is you yourself. You are visible because by accepting cookies and allowing these companies to access your data you openly give them your information allowing them to do whatever they want with it. 
+The next thing that is visible is you yourself. You are visible because by accepting cookies and allowing these companies to access your data, you openly give them your information, allowing them to do whatever they want with it. 
 
 This brings me to who is invisible in these networks. Who is invisible in these networks are the people behind the scenes who obtain access to your information. Through your prompts they are able to allow their software and networks to be more aligned with your preferences and give you targeted advertisements at the same time.
 

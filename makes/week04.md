@@ -17,21 +17,21 @@
 </details>
 
 ## Commentary
-In this comic I wanted to create a story that I heavily related to a couple years ago. The story of how hard it was for me to pick a school due to my parents playing a huge role in where I went to school and the fact that essentially all of my friends were going to one school. Gemini in my opinion did a decent job at capturing some of this.
+In this comic, I wanted to create a story that I heavily related to a couple years ago. The story of how hard it was for me to pick a school due to my parents playing a huge role in where I went to school and the fact that essentially all of my friends were going to one school. Gemini, in my opinion, did a decent job at capturing some of this.
 
-The AI made it very easy to figure out what parts were essential to the story and what components made the 6 panel limit and I feel like if it was me deciding it would have taken a solid 10x longer than it did for the AI. I really did not like how inconsistent the story was when it came down to the schools. The character claims that he is debating on going to this “North High School” because his friends all go there and he would know everyone. However when he gets to the school for his visit all of the sudden he doesn’t know anyone. This makes absolutely no sense and really takes away from the story.
+The AI made it very easy to figure out what parts were essential to the story and what components made the 6-panel limit, and I feel like if it were me deciding, it would have taken a solid 10x longer than it did for the AI. I really did not like how inconsistent the story was when it came down to the schools. The character claims that he is debating on going to this “North High School” because his friends all go there and he would know everyone. However, when he gets to the school for his visit, all of a sudden he doesn’t know anyone. This makes absolutely no sense and really takes away from the story.
 
-The tiny mistake I mentioned above shows the inconsistency AI presents when trying to tell and create a story. AI is unable to generate an original and consistent story because it does not have the skill that humans have of facing the challenges humans face within our heads which is why I believe it messed up in the story telling process.
+The tiny mistake I mentioned above shows the inconsistency AI presents when trying to tell and create a story. AI is unable to generate an original and consistent story because it does not have the skill that humans have of facing the challenges humans face within our heads, which is why I believe it messed up in the story telling process.
 
 ## Reflection
 
 > **Prompt:** Is AI a collaborator, tool, or plagiarist in storytelling?
 
-I feel like in storytelling it could be both a plagiarist or a collaborator/tool but it depends on how the user proceeds to use it. In the past we talked about how AI just repeats what is already known by humans almost like a parrot. Therefore it has no original thoughts/writing it could create so it essentially is copying and plagiarizing everything it has seen without us openly knowing. 
+I feel like in storytelling it could be either a plagiarist or a collaborator/tool, but it depends on how the user proceeds to use it. In the past we talked about how AI just repeats what is already known by humans, almost like a parrot. Therefore, it has no original thoughts/writing it could create so it essentially is copying and plagiarizing everything it has seen without us openly knowing. 
 
-However it can still be used as a tool/collaborator. In my own personal writing experience I have often asked AI different prompts on how I could improve a certain scene whether it was for the atmosphere or setting I was creating or had already made. This really helped out my writing and increased the overall strength of the story I was crafting. While this helped me, I feel once you become too reliant on AI that is where you lose the authenticity and you personally become the plagiarist when writing.
+However, it can still be used as a tool/collaborator. In my own personal writing experience, I have often asked AI different prompts on how I could improve a certain scene, whether it was for the atmosphere or setting I was creating or had already made. This really helped out my writing and increased the overall strength of the story I was crafting. While this helped me, I feel once you become too reliant on AI, that is where you lose the authenticity and you personally become the plagiarist when writing.
 
 ## Attribution & AI Use
 - **Tool used:** Google Gemini
-- **Human Contribution:** For this make I told AI what I wanted the story to be about how I wanted it structured, along with the different topics I wanted to see within the story.
+- **Human Contribution:** For this make, I told AI what I wanted the story to be about, how I wanted it structured, along with the different topics I wanted to see within the story.
 - **AI Role:** AI created the actual finished product and created all the drawings I requested.
