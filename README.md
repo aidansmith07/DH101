@@ -42,6 +42,7 @@ My portfolio for DH 101: weekly makes, weekly reflections on AI, and pages on ho
 | 11 | The Invisible Work of AI | [week11](https://aidansmith07.github.io/DH101/reflections/week11.html) |
 | 12 | Is AI Sustainable? | [week12](https://aidansmith07.github.io/DH101/reflections/week12.html) |
 | 13 | Imagining AI Futures | [week13](https://aidansmith07.github.io/DH101/reflections/week13.html) |
+| 14 | Final Reflection: Staying Human | [week14](https://aidansmith07.github.io/DH101/reflections/week14.html) |
 
 ## Pages
 
