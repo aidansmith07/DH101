@@ -86,7 +86,7 @@ In digital humanities scholarship, images are not mere decorations; they are pri
 | 03 — Selfie & Identity | 2 AI-generated portraits | Alt text describing hair, eyes, clothing, framing, and the prompt changes between them |
 | 04 — Comic & Storytelling | 6-panel comic | Alt text summarizing the story, plus a full panel-by-panel transcript in an expandable section |
 | 05 — GIF & Remix Culture | Animated meme GIF | Alt text describing the motion and the on-screen caption |
-| 06 — Text & Distant Reading | Voyant embed + 2 screenshots | Embed title and direct link; screenshot alt text includes the actual word counts and Gemini's summary |
+| 06 — Text & Distant Reading | 3 Voyant embeds (Cirrus, Trends, Reader) + 2 screenshots | Each embed has a title and a direct link; screenshot alt text includes the actual word counts, the Trends pattern, and Gemini's summary |
 | 07 — Mapping AI Worlds | Google My Maps embed + snapshot | Embed title and direct link; snapshot alt text lists the layers, companies, and routes |
 | 08 — Networks of Knowledge & Power | Kumu embed + snapshot | Embed title and direct link; snapshot alt text lists every node group and how they connect |
 | 09 — Bots & Generators | 11 AI-generated images | Each image has alt text describing what changed from the previous prompt |

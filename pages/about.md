@@ -1,4 +1,4 @@
-# Operator Dossier // About Me
+# About Me
 
 > **SYSTEM CLEARANCE:** LEVEL-1 OPERATOR  
 > **INSTITUTION:** Denison University  

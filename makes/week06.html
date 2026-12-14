@@ -80,25 +80,35 @@
     <article class="markdown-body">
 <h1 id="week-6-text-distant-reading">Week 6 – Text &amp; Distant Reading</h1>
 <h2 id="the-artifact">The Artifact</h2>
-<iframe loading="lazy" title="Voyant Tools Reader interactive digital textual analysis interface for the course corpus" style="width: 100%; max-width: 600px; height: 380px; border: 1px solid var(--border-cyan);" src="https://voyant-tools.org/tool/Reader/?skipToDocId=db6220cdde0973b73700d00e33292d17&corpus=9048bf050d0b8ab2ba5a886ee3a03eff">
-  <p><a href="https://voyant-tools.org/tool/Reader/?skipToDocId=db6220cdde0973b73700d00e33292d17&corpus=9048bf050d0b8ab2ba5a886ee3a03eff" target="_blank" rel="noopener noreferrer">Open Voyant Tools Reader textual analysis interface directly in a new tab</a></p>
+<h3 id="voyant-tools-dashboard">Voyant Tools Dashboard</h3>
+<p><img src="../assets/makes/week06/voyant-dashboard-cleaned.png" alt="Screenshot of the Voyant Tools dashboard for the cleaned text of The Cask of Amontillado. The Cirrus word cloud is dominated by 'amontillado', 'said', 'fortunato', 'ugh' and 'replied', with smaller words such as 'luchesi', 'bones', 'catacombs', 'nitre' and 'vaults'. The Reader begins with the story's first line, &quot;The thousand injuries of Fortunato I had borne&quot;, with no Project Gutenberg header. The Trends graph shows 'ugh' as a single sharp red spike in segment 4 of 10, while 'amontillado' rises and falls across the whole story. The summary reports 1 document with 2,341 total words and 792 unique word forms, vocabulary density 0.338, and most frequent words said (24), amontillado (16), ugh (15), fortunato (14) and replied (8)." title="Voyant Tools analysis of The Cask of Amontillado (cleaned text)" loading="lazy"></p>
+<h3 id="interactive-voyant-views">Interactive Voyant Views</h3>
+<h4 id="cirrus-word-cloud">Cirrus (word cloud)</h4>
+<iframe loading="lazy" title="Voyant Tools Cirrus word cloud of the cleaned text of The Cask of Amontillado" style="width: 100%; max-width: 600px; height: 380px; border: 1px solid var(--border-cyan);" src="https://voyant-tools.org/tool/Cirrus/?corpus=9fa716ebd17f2ea285f91cebe23ae6dc">
+  <p><a href="https://voyant-tools.org/tool/Cirrus/?corpus=9fa716ebd17f2ea285f91cebe23ae6dc" target="_blank" rel="noopener noreferrer">Open the Cirrus word cloud in Voyant Tools</a></p>
 </iframe>
-<p><small><em>Interactive digital text analysis powered by Voyant Tools. If the frame does not load, <a href="https://voyant-tools.org/tool/Reader/?skipToDocId=db6220cdde0973b73700d00e33292d17&corpus=9048bf050d0b8ab2ba5a886ee3a03eff" target="_blank" rel="noopener noreferrer">view the corpus directly in Voyant Tools</a>.</em></small></p>
+<h4 id="trends">Trends</h4>
+<iframe loading="lazy" title="Voyant Tools Trends graph of said, amontillado, ugh, fortunato and replied across The Cask of Amontillado" style="width: 100%; max-width: 600px; height: 380px; border: 1px solid var(--border-cyan);" src="https://voyant-tools.org/tool/Trends/?query=said&query=amontillado&query=ugh&query=fortunato&query=replied&mode=document&corpus=9fa716ebd17f2ea285f91cebe23ae6dc">
+  <p><a href="https://voyant-tools.org/tool/Trends/?query=said&query=amontillado&query=ugh&query=fortunato&query=replied&mode=document&corpus=9fa716ebd17f2ea285f91cebe23ae6dc" target="_blank" rel="noopener noreferrer">Open the Trends graph in Voyant Tools</a></p>
+</iframe>
+<h4 id="reader">Reader</h4>
+<iframe loading="lazy" title="Voyant Tools Reader showing the cleaned text of The Cask of Amontillado" style="width: 100%; max-width: 600px; height: 380px; border: 1px solid var(--border-cyan);" src="https://voyant-tools.org/tool/Reader/?skipToDocId=2061bcbbb1b2685520d7581f41e2948e&corpus=9fa716ebd17f2ea285f91cebe23ae6dc">
+  <p><a href="https://voyant-tools.org/tool/Reader/?skipToDocId=2061bcbbb1b2685520d7581f41e2948e&corpus=9fa716ebd17f2ea285f91cebe23ae6dc" target="_blank" rel="noopener noreferrer">Open the Reader in Voyant Tools</a></p>
+</iframe>
+<p><small><em>Interactive views powered by Voyant Tools. If a frame does not load, open the <a href="https://voyant-tools.org/tool/Cirrus/?corpus=9fa716ebd17f2ea285f91cebe23ae6dc" target="_blank" rel="noopener noreferrer">Cirrus word cloud</a>, <a href="https://voyant-tools.org/tool/Trends/?query=said&query=amontillado&query=ugh&query=fortunato&query=replied&mode=document&corpus=9fa716ebd17f2ea285f91cebe23ae6dc" target="_blank" rel="noopener noreferrer">Trends graph</a>, or <a href="https://voyant-tools.org/tool/Reader/?skipToDocId=2061bcbbb1b2685520d7581f41e2948e&corpus=9fa716ebd17f2ea285f91cebe23ae6dc" target="_blank" rel="noopener noreferrer">Reader</a> directly in Voyant Tools.</em></small></p>
 <h3 id="cleaning-the-text">Cleaning the Text</h3>
-<p>My first Voyant run (the screenshot below) included Project Gutenberg's "eBook" header, which inflated the counts. I removed the header and license so that only Poe's story was counted:</p>
+<p>My first Voyant run included Project Gutenberg's "eBook" header, which inflated the counts. I removed the header and license so that only Poe's story was counted, then ran Voyant again (the dashboard and views above):</p>
 <table>
 <thead>
 <tr><th scope="col"></th><th scope="col">First run (with Gutenberg header)</th><th scope="col">Story only (cleaned)</th></tr>
 </thead>
 <tbody>
-<tr><td>Total words</td><td>2,482</td><td>2,349</td></tr>
-<tr><td>Unique words</td><td>855</td><td>796</td></tr>
-<tr><td>"amontillado"</td><td>20</td><td>17 (16 in the story, plus the title)</td></tr>
+<tr><td>Total words</td><td>2,482</td><td>2,341</td></tr>
+<tr><td>Unique words</td><td>855</td><td>792</td></tr>
+<tr><td>Vocabulary density</td><td>0.344</td><td>0.338</td></tr>
+<tr><td>"amontillado"</td><td>20</td><td>16</td></tr>
 </tbody>
 </table>
-<p>The cleaned counts were made from the story text alone; Voyant may count a few words differently.</p>
-<h3 id="voyant-tools">Voyant Tools</h3>
-<p><img src="../assets/makes/week06/voyant-dashboard.png" alt="Screenshot of the Voyant Tools dashboard for The Cask of Amontillado, from the first run before the Gutenberg header was removed. A word cloud is dominated by 'amontillado', 'said', 'fortunato', 'ugh' and 'replied'; the Reader pane shows the Project Gutenberg text; a Trends line graph tracks those words across document segments. The summary reports 1 document with 2,482 total words and 855 unique word forms, vocabulary density 0.344, and most frequent words said (24), amontillado (20), ugh (15), fortunato (14) and replied (8)." title="Voyant Tools analysis of The Cask of Amontillado (first run)" loading="lazy"></p>
 <h3 id="one-voyant-finding-the-ugh-spike">One Voyant Finding: the "Ugh" Spike</h3>
 <p>In the Cirrus word cloud, "ugh" is one of the biggest words, and it is the third most frequent word in the story (15 times). That makes it look like a theme. But in the Trends view it is a single spike, and when I found it in the text, all 15 come from one line, about a third of the way through, when Fortunato starts coughing in the damp vaults:</p>
 <blockquote>
