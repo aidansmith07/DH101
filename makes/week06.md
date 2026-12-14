@@ -65,6 +65,7 @@ Neither tool caught the irony that makes the story work. Voyant found the cough 
   - Author: Edgar Allan Poe
   - Source: [https://www.gutenberg.org/cache/epub/1063/pg1063.txt](https://www.gutenberg.org/cache/epub/1063/pg1063.txt)
 - **Tools Used:** Voyant, Google Gemini
+- **AI prompts:** "Summarize this," followed by the full Project Gutenberg text of the story (with the eBook header still included).
 - **What Each Tool Could Not Do:**
   - **Voyant** counted words but could not tell that all 15 "ugh"s are one coughing fit, or why that moment matters.
   - **Gemini** summarized the plot but stated as fact that the crime was never discovered, which the story does not say, and missed the irony of Montresor's confession.

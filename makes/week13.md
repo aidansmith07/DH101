@@ -28,6 +28,7 @@ I imagine AI futures as somewhere in between. On one hand, relying on AI for eve
 
 ## Attribution & AI Use
 - **Tools used:** Google Gemini, used to create the image
+- **AI prompts:** "Make me an image of humans becoming too reliant on AI. The world should be heavily overpopulated and show the people as overweight, and uninterested in cleaning up after themselves."
 - **What AI generated:** The image
 - **Sources:** None beyond my own prompt.
 - **License:** The image was generated with Google Gemini and is used under Google's terms of service; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).

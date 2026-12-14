@@ -32,8 +32,9 @@ I feel like in storytelling it could be either a plagiarist or a collaborator/to
 However, it can still be used as a tool/collaborator. In my own personal writing experience, I have often asked AI different prompts on how I could improve a certain scene, whether it was for the atmosphere or setting I was creating or had already made. This really helped out my writing and increased the overall strength of the story I was crafting. While this helped me, I feel once you become too reliant on AI, that is where you lose the authenticity and you personally become the plagiarist when writing.
 
 ## Attribution & AI Use
-- **Tool used:** Google Gemini
-- **Human Contribution:** For this make, I told AI what I wanted the story to be about, how I wanted it structured, along with the different topics I wanted to see within the story.
-- **AI Role:** AI created the actual finished product and created all the drawings I requested.
+- **Tools used:** Google Gemini
+- **AI prompts:** "Make me 6 pictures in a cartoon/comic format about a kid struggling to figure out where he is going to go to school. Make sure you include dialogue."
+- **What AI generated:** AI created the actual finished product and created all the drawings I requested.
+- **What you changed or decided:** For this make, I told AI what I wanted the story to be about, how I wanted it structured, along with the different topics I wanted to see within the story.
 - **Sources:** None; the story is based on my own experience choosing a school.
 - **License:** The comic was generated with Google Gemini and is used under Google's terms of service; my writing is shared under this site's [MIT License](https://github.com/aidansmith07/DH101/blob/main/LICENSE).
