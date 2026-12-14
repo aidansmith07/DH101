@@ -29,6 +29,20 @@ I feel like who is responsible the most for this is the government along with th
 - **Week 7:** Gemini told me that tech companies fund their data centers with their own money. That didn't make sense to me, so I kept researching and found that public money and tax breaks are also involved.
 - **Week 3:** DALL-E ignored part of my prompt and gave me what most people would consider an "ideal" face. I treated that as evidence of bias in the model instead of accepting the output.
 
+## Limits, Bias & Ethics
+
+In Week 4, I wrote that AI "just repeats what is already known by humans, almost like a parrot." Bender et al. make the same point more precisely: a language model stitches together "sequences of linguistic forms it has observed in its vast training data . . . without any reference to meaning" (617). I saw that limit in my Week 6 make, where Gemini's summary of "The Cask of Amontillado" said Montresor's crime "has never been discovered," which the story never says. The summary sounded confident, so the mistake was easy to miss.
+
+Bias is the second limit. Johnson and Salter point out that every training set "has been curated by someone," and that person's choices shape "what is included and what is excluded and therefore the resulting AI" (210). In Week 3, I asked DALL-E for "the fattest face known to mankind," and it gave me a more "ideal" face anyway. That was the training data's idea of a good face, not mine.
+
+The last limit is cost. Bender et al. argue that the environmental and financial costs of large models fall on "marginalized communities that are least likely to benefit" from them (610), which matches what I found about mining and e-waste in Week 12. That is why I use AI to brainstorm and polish, check what it tells me, and disclose every use.
+
+### Works Cited
+
+Bender, Emily M., et al. "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency*, ACM, 2021, pp. 610–23, [https://doi.org/10.1145/3442188.3445922](https://doi.org/10.1145/3442188.3445922).
+
+Johnson, Emily K., and Anastasia Salter. *Critical Making in the Age of AI*. Amherst College Press, 2025, [https://doi.org/10.3998/mpub.14510509](https://doi.org/10.3998/mpub.14510509).
+
 ## AI Help on This Website
 
 I used Claude (Anthropic) to help build this site: converting my pages to styled HTML, fixing links, writing image alt text and card descriptions, compiling my attribution entries from what each make shows, and proofreading grammar. After instructor feedback, I also used Claude to research sources for and draft the revised sections of my Week 1, 6, and 7 makes; those makes say so in their attribution boxes. My other artifacts and reflections are my own. Every use is listed in my [AI Use Log](../ai-log/ai-use-log.md).
